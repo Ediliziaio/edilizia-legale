@@ -508,7 +508,7 @@ export const articlesMeta: ArticleMeta[] = [
       "recupero spese legali"
     ],
     "intro": "Una causa per difetti costruttivi comporta il compenso dell'avvocato secondo i parametri forensi, il contributo unificato per scaglione di valore, le anticipazioni forfettarie, il consulente tecnico di parte e il fondo spese del consulente d'ufficio. Chi perde è di regola condannato a rimborsare le spese, ma l'anticipo resta a carico di chi agisce.",
-    "updatedAt": "2026-08-18"
+    "updatedAt": "2026-11-18"
   },
   {
     "slug": "accertamento-tecnico-preventivo",
@@ -604,7 +604,7 @@ export const articlesMeta: ArticleMeta[] = [
       "autorizzazione al subappalto"
     ],
     "intro": "Un contratto di subappalto edile deve indicare le lavorazioni, i prezzi, i tempi, le modalità di contabilizzazione e i termini di pagamento. Le clausole che proteggono davvero chi esegue sono altre: termini di pagamento non subordinati all'incasso dell'appaltatore, penali speculari, limiti alle ritenute e consenso preventivo alla cessione del credito.",
-    "updatedAt": "2026-08-18"
+    "updatedAt": "2026-11-18"
   },
   {
     "slug": "congruita-manodopera-durc",
@@ -642,7 +642,7 @@ export const articlesMeta: ArticleMeta[] = [
       "danno da fermo cantiere"
     ],
     "intro": "Quando il cantiere si ferma per cause non imputabili all'impresa, i maggiori oneri si recuperano su quattro voci: spese generali infruttifere, mancato ammortamento di macchine e attrezzature, retribuzioni al personale rimasto inoperoso e mancata utilizzazione della capacità produttiva. Servono però un verbale di sospensione compilato correttamente e la riserva iscritta subito.",
-    "updatedAt": "2026-08-18"
+    "updatedAt": "2026-11-18"
   },
   {
     "slug": "vizi-appalto-condominiale",
@@ -978,5 +978,26 @@ export const articlesMeta: ArticleMeta[] = [
     ],
     "intro": "Per dimostrare i lavori eseguiti servono documenti nati in cantiere nel momento dei fatti: SAL e verbali sottoscritti dal committente, varianti autorizzate per iscritto, foto con data e posizione, rapportini firmati, email e PEC tracciate. La fattura da sola non prova nulla. In causa pesa ciò che l'altra parte ha firmato, ricevuto o non può credibilmente disconoscere.",
     "updatedAt": "2026-09-15"
+  },
+  {
+    "slug": "condono-edilizio-silenzio-assenso-proposte-2027",
+    "title": "Condono edilizio e silenzio-assenso: regole vigenti e proposte per il 2027",
+    "excerpt": "Condono edilizio e silenzio-assenso: come distinguere le proposte per il 2027 dalle regole vigenti e quali documenti esaminare nella pratica.",
+    "category": "Privati",
+    "date": "22 novembre 2026",
+    "readTime": "14 min",
+    "author": "Redazione Edilizia Legale",
+    "cover": "from-navy to-navy-light",
+    "coverImage": "/images/guide/condono-edilizio-silenzio-assenso-proposte-2027-cover.webp",
+    "coverCaption": "Illustrazione editoriale generata con AI.",
+    "coverAlt": "Fascicoli, disegni architettonici e modello di edificio su una scrivania, illustrazione delle verifiche documentali.",
+    "keywords": [
+      "condono edilizio 2027",
+      "condono edilizio ultime notizie",
+      "silenzio assenso condono",
+      "pratiche condono pendenti"
+    ],
+    "intro": "Il tema del silenzio-assenso sulle domande di condono edilizio è tornato nel dibattito sulla manovra 2027. L’aggiornamento ANSA del 22 novembre riferisce una proposta della Lega sui tempi di risposta dei Comuni. La notizia riguarda un possibile intervento legislativo; la posizione di un immobile va invece ricostruita attraverso la disciplina applicabile e il suo fascicolo. Per chi possiede una casa con una vecchia istanza, il punto essenziale è capire quale domanda sia stata presentata, che cosa comprendesse e quali atti siano intervenuti. Il tempo trascorso è un elemento della verifica, da collocare nel procedimento corretto. Questa guida offre un metodo per preparare un confronto professionale documentato, distinguendo il quadro vigente dalle ipotesi di modifica.",
+    "updatedAt": null
   }
 ];

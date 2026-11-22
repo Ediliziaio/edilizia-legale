@@ -205,6 +205,10 @@ export const ARTICLE_SEO: Record<string, ArticleSeo> = {
   "come-dimostrare-lavori-eseguiti": {
     "seoTitle": "Come dimostrare i lavori eseguiti in cantiere",
     "metaDescription": "Foto, rapportini, SAL firmati, giornale dei lavori: quali prove di cantiere reggono davanti al giudice e come raccoglierle ogni giorno."
+  },
+  "condono-edilizio-silenzio-assenso-proposte-2027": {
+    "seoTitle": "Condono e silenzio-assenso: regole e proposte 2027",
+    "metaDescription": "Condono edilizio e silenzio-assenso: come distinguere le proposte per il 2027 dalle regole vigenti e quali documenti esaminare nella pratica."
   }
 };
 

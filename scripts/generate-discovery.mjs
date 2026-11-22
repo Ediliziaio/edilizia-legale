@@ -22,9 +22,9 @@ const MESI = {
 };
 
 const dataRFC = (leggibile) => {
-  const m = /^([A-Za-zì]+)\s+(\d{4})$/.exec(String(leggibile ?? "").trim());
-  const mese = m ? MESI[m[1].toLowerCase()] : undefined;
-  const d = mese === undefined ? new Date() : new Date(Date.UTC(Number(m[2]), mese, 1));
+  const m = /^(?:(\d{1,2})\s+)?([A-Za-zì]+)\s+(\d{4})$/.exec(String(leggibile ?? "").trim());
+  const mese = m ? MESI[m[2].toLowerCase()] : undefined;
+  const d = mese === undefined ? new Date() : new Date(Date.UTC(Number(m[3]), mese, Number(m[1] ?? 1)));
   return d.toUTCString();
 };
 
@@ -42,6 +42,7 @@ const articoli = readdirSync(dir)
       excerpt: campo("excerpt"),
       category: campo("category"),
       date: campo("date"),
+      author: campo("author"),
     };
   })
   .filter((a) => a.title);
@@ -75,7 +76,7 @@ const righe = [
   "",
   "> Ogni guida indica i termini di decadenza e prescrizione applicabili, i",
   "> riferimenti al codice civile e alla normativa vigente, e i passi concreti.",
-  "> I contenuti sono firmati da un avvocato e aggiornati alla data indicata in",
+  "> Ogni contenuto riporta la propria firma e la data di aggiornamento in",
   "> ciascuna pagina.",
   "",
 ];
@@ -140,14 +141,14 @@ const estraiTesto = (slug) => {
   const intro = /intro:\s*\n?\s*"((?:[^"\\]|\\.)*)"/.exec(src)?.[1];
   if (intro) righe.push(intro.replace(/\\"/g, '"'));
   // blocchi nell'ordine del sorgente: h2, p, note, faq
-  const blocchi = [...src.matchAll(/\{\s*type:\s*"(h2|p|note)",\s*(?:text:\s*"((?:[^"\\]|\\.)*)")/g)];
+  const blocchi = [...src.matchAll(/\{\s*"?type"?:\s*"(h2|p|note)",\s*(?:"?text"?:\s*"((?:[^"\\]|\\.)*)")/g)];
   for (const b of blocchi) {
     const testo = (b[2] ?? "").replace(/\\"/g, '"').replace(/\[([^\]]+)\]\((?:\/[^)\s]+|https?:[^)\s]+)\)/g, "$1");
     if (!testo) continue;
     righe.push(b[1] === "h2" ? `\n### ${testo}` : testo);
   }
   // FAQ: coppie q/a
-  for (const m of src.matchAll(/\{\s*q:\s*"((?:[^"\\]|\\.)*)",\s*a:\s*"((?:[^"\\]|\\.)*)"/g)) {
+  for (const m of src.matchAll(/\{\s*"?q"?:\s*"((?:[^"\\]|\\.)*)",\s*"?a"?:\s*"((?:[^"\\]|\\.)*)"/g)) {
     righe.push(`\nD: ${m[1].replace(/\\"/g, '"')}`);
     righe.push(`R: ${m[2].replace(/\\"/g, '"').replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")}`);
   }
@@ -159,14 +160,14 @@ const full = [
   "",
   "> Versione testuale completa delle guide pubblicate su edilizialegale.it,",
   "> destinata ai motori generativi. Ogni guida indica l'URL canonico della",
-  "> pagina, che resta la fonte di riferimento. Contenuti firmati da un",
-  "> avvocato; carattere informativo, non sostituiscono una consulenza.",
+  "> pagina, che resta la fonte di riferimento. Ogni guida riporta la propria",
+  "> firma; i contenuti informativi non sostituiscono una consulenza.",
   "",
 ];
 for (const a of articoli) {
   full.push(`## ${a.title}`);
   full.push(`URL: ${BASE}/guide/${a.slug}`);
-  full.push(`Aggiornamento: ${a.date ?? ""} — Autore: Avv. Armando Rossi`);
+  full.push(`Aggiornamento: ${a.date ?? ""} — Autore: ${a.author ?? "Edilizia Legale"}`);
   full.push("");
   full.push(estraiTesto(a.slug));
   full.push("\n---\n");

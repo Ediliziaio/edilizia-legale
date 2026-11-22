@@ -251,7 +251,11 @@ const buildSchemas = (article: ArticleMeta, content?: Block[]) => {
     "headline": article.title,
     "description": article.excerpt,
     "image": [image],
-    "author": {
+    "author": /^Redazione\b/.test(article.author) ? {
+      "@type": "Organization",
+      "name": article.author,
+      "url": SITE_URL,
+    } : {
       "@type": "Person",
       "@id": AUTHOR_ID,
       "name": article.author,
@@ -319,8 +323,10 @@ const buildSchemas = (article: ArticleMeta, content?: Block[]) => {
       "@id": url,
       // Revisione professionale dichiarata: chi ha controllato il contenuto e
       // quando. In materia YMYL e' il segnale di affidabilita' piu' diretto.
-      "reviewedBy": { "@id": AUTHOR_ID },
-      "lastReviewed": article.updatedAt ?? toISODate(article.date) ?? article.date,
+      ...(!/^Redazione\b/.test(article.author) ? {
+        "reviewedBy": { "@id": AUTHOR_ID },
+        "lastReviewed": article.updatedAt ?? toISODate(article.date) ?? article.date,
+      } : {}),
     },
     // Il titolo e il blocco di risposta diretta sono le due parti che un
     // assistente vocale deve poter leggere ad alta voce da sole.
@@ -784,11 +790,10 @@ const Articolo = () => {
                   </p>
                 </div>
                 </div>
-                <ArticleCover
-                  article={article}
-                  eager
-                  className="hidden lg:block rounded-2xl aspect-[4/3] shadow-soft"
-                />
+                <div className="hidden lg:block">
+                  <ArticleCover article={article} eager className="rounded-2xl aspect-[4/3] shadow-soft" />
+                  {article.coverCaption && <p className="mt-2 text-xs text-white/75">{article.coverCaption}</p>}
+                </div>
               </div>
             </div>
           </section>
@@ -822,7 +827,7 @@ const Articolo = () => {
                     </details>
                   )}
 
-                  <article>{article.content.map(renderBlock)}</article>
+                  <article data-editorial-body>{article.content.map(renderBlock)}</article>
 
                   <ArticleSources content={article.content} />
 
@@ -855,7 +860,12 @@ const Articolo = () => {
                     </section>
                   )}
 
-                  <ELAuthorBox />
+                  {/^Redazione\b/.test(article.author) ? (
+                    <aside className="mt-12 bg-muted/40 border border-border rounded-2xl p-6">
+                      <p className="text-sm font-bold text-navy">{article.author}</p>
+                      <p className="mt-2 text-sm text-foreground/70">Approfondimento informativo basato sulle fonti indicate nell’articolo. La valutazione di una pratica richiede l’esame dei documenti del caso concreto.</p>
+                    </aside>
+                  ) : <ELAuthorBox />}
 
                   {/* CTA box */}
                   <div className="mt-12 bg-navy text-white rounded-2xl p-7 lg:p-9">

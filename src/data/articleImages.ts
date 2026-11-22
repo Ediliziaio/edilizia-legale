@@ -411,6 +411,10 @@ export const articleImages: Record<string, string | null> = {
   "come-dimostrare-lavori-eseguiti-2": "/images/guide/come-dimostrare-lavori-eseguiti-2.webp",
   // Ufficio di un'impresa edile con un tablet aperto sulla scheda di una commessa: elenco di SAL firmati, varianti, foto del cantiere e documenti
   "come-dimostrare-lavori-eseguiti-3": "/images/guide/come-dimostrare-lavori-eseguiti-3.webp",
+
+  // condono-edilizio-silenzio-assenso-proposte-2027
+  // Copertina di «Condono edilizio e silenzio-assenso: regole vigenti e proposte per il 2027»
+  "condono-edilizio-silenzio-assenso-proposte-2027-cover": "/images/guide/condono-edilizio-silenzio-assenso-proposte-2027-cover.webp",
 };
 
 export const getArticleImage = (slot: string): string | null => articleImages[slot] ?? null;
@@ -572,6 +576,7 @@ export const articleImageAlt: Record<string, string> = {
   "come-dimostrare-lavori-eseguiti-1": "Capocantiere in un appartamento in ristrutturazione che fotografa con lo smartphone le tracce degli impianti prima della chiusura con l'intonaco",
   "come-dimostrare-lavori-eseguiti-2": "Committente che firma sullo smartphone un documento di variante mentre il capocantiere indica una parete in costruzione",
   "come-dimostrare-lavori-eseguiti-3": "Ufficio di un'impresa edile con un tablet aperto sulla scheda di una commessa: elenco di SAL firmati, varianti, foto del cantiere e documenti",
+  "condono-edilizio-silenzio-assenso-proposte-2027-cover": "Copertina di «Condono edilizio e silenzio-assenso: regole vigenti e proposte per il 2027»",
 };
 
 export const getArticleImageAlt = (slot: string): string | undefined => articleImageAlt[slot];

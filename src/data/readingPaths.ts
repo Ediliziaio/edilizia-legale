@@ -1,6 +1,11 @@
 /** Percorsi editoriali: collegano questioni successive dello stesso caso. */
 export const readingPaths = [
   {
+    title: "Pratiche edilizie e opere da verificare",
+    description: "Distingui le proposte sul condono dalle norme vigenti e collega il fascicolo agli atti ricevuti.",
+    slugs: ["condono-edilizio-silenzio-assenso-proposte-2027", "ordinanza-demolizione-cosa-fare"],
+  },
+  {
     title: "Contratto e pagamenti del subappalto",
     description: "Dalle clausole prima della firma ai pagamenti e alle ritenute da controllare.",
     slugs: ["contratto-subappalto-clausole", "subappaltatore-non-pagato", "ritenuta-a-garanzia", "contratto-appalto-impresa"],

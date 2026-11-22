@@ -25,9 +25,9 @@ interface ArticleCoverProps {
  */
 const ArticleCover = ({ article, className = "", eager = false }: ArticleCoverProps) => {
   const slot = `${article.slug}-cover`;
-  const src = getArticleImage(slot);
+  const src = getArticleImage(slot) ?? article.coverImage;
   // Il brief della foto descrive la scena; il titolo dell'articolo no.
-  const alt = getArticleImageAlt(slot) ?? article.title;
+  const alt = article.coverAlt ?? getArticleImageAlt(slot) ?? article.title;
   const { from, to, icon: Icon } = CAT[article.category];
 
   if (src) {

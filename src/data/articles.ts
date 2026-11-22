@@ -50,6 +50,8 @@ export type Article = {
   author: string;
   cover: string;
   coverImage?: string;
+  coverAlt?: string;
+  coverCaption?: string;
   intro: string;
   content: Block[];
   keywords?: string[];
@@ -166,11 +168,15 @@ const IT_MONTHS: Record<string, string> = {
 };
 
 export const toISODate = (display: string): string | undefined => {
-  const m = display.trim().toLowerCase().match(/^([a-zà-ù]+)\s+(\d{4})$/);
+  const m = display.trim().toLowerCase().match(/^(?:(\d{1,2})\s+)?([a-zà-ù]+)\s+(\d{4})$/);
   if (!m) return undefined;
-  const mm = IT_MONTHS[m[1]];
+  const mm = IT_MONTHS[m[2]];
   if (!mm) return undefined;
-  return `${m[2]}-${mm}-01`;
+  const day = Number(m[1] ?? 1);
+  const year = Number(m[3]);
+  const date = new Date(Date.UTC(year, Number(mm) - 1, day));
+  if (date.getUTCMonth() !== Number(mm) - 1 || date.getUTCDate() !== day) return undefined;
+  return `${m[3]}-${mm}-${String(day).padStart(2, "0")}`;
 };
 
 /**

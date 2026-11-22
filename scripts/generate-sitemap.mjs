@@ -45,9 +45,9 @@ const MESI = {
 
 /** "Agosto 2026" -> "2026-08-01". Se non si riesce a leggere, si usa la data di build. */
 const dataISO = (leggibile) => {
-  const m = /^([A-Za-zì]+)\s+(\d{4})$/.exec(String(leggibile ?? "").trim());
-  const mese = m && MESI[m[1].toLowerCase()];
-  return mese ? `${m[2]}-${mese}-01` : today;
+  const m = /^(?:(\d{1,2})\s+)?([A-Za-zì]+)\s+(\d{4})$/.exec(String(leggibile ?? "").trim());
+  const mese = m && MESI[m[2].toLowerCase()];
+  return mese ? `${m[3]}-${mese}-${String(m[1] ?? 1).padStart(2, "0")}` : today;
 };
 
 /**
