@@ -1,6 +1,7 @@
 import { useState, useEffect, type ReactNode } from "react";
 import { useParams, Link, Navigate } from "react-router-dom";
 import SEO from "@/components/SEO";
+import GooglePreferiti from "@/components/GooglePreferiti";
 import ELHeader from "@/components/ELHeader";
 import ELFooter from "@/components/ELFooter";
 import ELContactModal from "@/components/ELContactModal";
@@ -789,6 +790,7 @@ const Articolo = () => {
                     {article.intro}
                   </p>
                 </div>
+                <GooglePreferiti />
                 </div>
                 <div className="hidden lg:block">
                   <ArticleCover article={article} eager className="rounded-2xl aspect-[4/3] shadow-soft" />
