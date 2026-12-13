@@ -235,6 +235,10 @@ const wordCountOf = (blocks?: Block[]): number => {
   return n;
 };
 
+// An explicit per-article organization is a byline, not a professional review.
+const hasEditorialAuthor = (article: Pick<ArticleMeta, "author" | "authorKind">): boolean =>
+  article.authorKind === "Organization" || /^Redazione\b/.test(article.author);
+
 const buildSchemas = (article: ArticleMeta, content?: Block[]) => {
   const url = `https://www.edilizialegale.it/guide/${article.slug}`;
   // Immagine per schema/Open Graph: la copertina collegata, altrimenti l'OG di sito.
@@ -252,7 +256,7 @@ const buildSchemas = (article: ArticleMeta, content?: Block[]) => {
     "headline": article.title,
     "description": article.excerpt,
     "image": [image],
-    "author": /^Redazione\b/.test(article.author) ? {
+    "author": hasEditorialAuthor(article) ? {
       "@type": "Organization",
       "name": article.author,
       "url": SITE_URL,
@@ -324,7 +328,7 @@ const buildSchemas = (article: ArticleMeta, content?: Block[]) => {
       "@id": url,
       // Revisione professionale dichiarata: chi ha controllato il contenuto e
       // quando. In materia YMYL e' il segnale di affidabilita' piu' diretto.
-      ...(!/^Redazione\b/.test(article.author) ? {
+      ...(!hasEditorialAuthor(article) ? {
         "reviewedBy": { "@id": AUTHOR_ID },
         "lastReviewed": article.updatedAt ?? toISODate(article.date) ?? article.date,
       } : {}),
@@ -862,7 +866,7 @@ const Articolo = () => {
                     </section>
                   )}
 
-                  {/^Redazione\b/.test(article.author) ? (
+                  {hasEditorialAuthor(article) ? (
                     <aside className="mt-12 bg-muted/40 border border-border rounded-2xl p-6">
                       <p className="text-sm font-bold text-navy">{article.author}</p>
                       <p className="mt-2 text-sm text-foreground/70">Approfondimento informativo basato sulle fonti indicate nell’articolo. La valutazione di una pratica richiede l’esame dei documenti del caso concreto.</p>

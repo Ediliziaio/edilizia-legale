@@ -50,10 +50,9 @@ npm run preview   # serve la build da dist/
 sezione. Il `lastmod` e' la data reale dell'ultima modifica del file sorgente (da git,
 shallow-safe): non e' la data di build, altrimenti Google smetterebbe di fidarsene.
 
-**IndexNow.** Dopo ogni build di produzione (`postbuild`, solo con `VERCEL_ENV=production`)
-le URL delle tre sezioni vengono inviate a IndexNow: Bing, e da li' ChatGPT Search, Copilot
-e DuckDuckGo, ricrawlano in ore. La chiave e' il file `public/<32 hex>.txt`. A mano:
-`npm run indexnow` oppure `npm run indexnow -- /guide/slug`.
+**IndexNow.** La build genera le sitemap, ma non invia notifiche automatiche.
+Dopo aver verificato una nuova guida in produzione, inviare solo il suo URL con
+`npm run indexnow -- /guide/slug`. La chiave resta nel file `public/<32 hex>.txt`.
 
 **Search Console e Bing Webmaster.** Il tag di verifica e' letto da due variabili d'ambiente
 di build, da impostare su Vercel (Settings → Environment Variables, ambiente Production):

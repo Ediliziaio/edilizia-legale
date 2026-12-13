@@ -415,6 +415,10 @@ export const articleImages: Record<string, string | null> = {
   // condono-edilizio-silenzio-assenso-proposte-2027
   // Copertina di «Condono edilizio e silenzio-assenso: regole vigenti e proposte per il 2027»
   "condono-edilizio-silenzio-assenso-proposte-2027-cover": "/images/guide/condono-edilizio-silenzio-assenso-proposte-2027-cover.webp",
+
+  // foto-difetti-ristrutturazione-fascicolo
+  // Copertina di «Foto dei difetti dopo la ristrutturazione: costruisci un fascicolo leggibile»
+  "foto-difetti-ristrutturazione-fascicolo-cover": "/images/guide/foto-difetti-ristrutturazione-fascicolo-cover.webp",
 };
 
 export const getArticleImage = (slot: string): string | null => articleImages[slot] ?? null;
@@ -577,6 +581,7 @@ export const articleImageAlt: Record<string, string> = {
   "come-dimostrare-lavori-eseguiti-2": "Committente che firma sullo smartphone un documento di variante mentre il capocantiere indica una parete in costruzione",
   "come-dimostrare-lavori-eseguiti-3": "Ufficio di un'impresa edile con un tablet aperto sulla scheda di una commessa: elenco di SAL firmati, varianti, foto del cantiere e documenti",
   "condono-edilizio-silenzio-assenso-proposte-2027-cover": "Copertina di «Condono edilizio e silenzio-assenso: regole vigenti e proposte per il 2027»",
+  "foto-difetti-ristrutturazione-fascicolo-cover": "Copertina di «Foto dei difetti dopo la ristrutturazione: costruisci un fascicolo leggibile»",
 };
 
 export const getArticleImageAlt = (slot: string): string | undefined => articleImageAlt[slot];
