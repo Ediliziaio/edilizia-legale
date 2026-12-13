@@ -48,6 +48,8 @@ export type Article = {
   date: string;
   readTime: string;
   author: string;
+  /** Explicit editorial byline; historical articles omit this field. */
+  authorKind?: "Organization";
   cover: string;
   coverImage?: string;
   coverAlt?: string;

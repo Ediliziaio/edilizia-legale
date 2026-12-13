@@ -999,5 +999,26 @@ export const articlesMeta: ArticleMeta[] = [
     ],
     "intro": "Il tema del silenzio-assenso sulle domande di condono edilizio è tornato nel dibattito sulla manovra 2027. L’aggiornamento ANSA del 22 novembre riferisce una proposta della Lega sui tempi di risposta dei Comuni. La notizia riguarda un possibile intervento legislativo; la posizione di un immobile va invece ricostruita attraverso la disciplina applicabile e il suo fascicolo. Per chi possiede una casa con una vecchia istanza, il punto essenziale è capire quale domanda sia stata presentata, che cosa comprendesse e quali atti siano intervenuti. Il tempo trascorso è un elemento della verifica, da collocare nel procedimento corretto. Questa guida offre un metodo per preparare un confronto professionale documentato, distinguendo il quadro vigente dalle ipotesi di modifica.",
     "updatedAt": null
+  },
+  {
+    "slug": "foto-difetti-ristrutturazione-fascicolo",
+    "title": "Foto dei difetti dopo la ristrutturazione: costruisci un fascicolo leggibile",
+    "excerpt": "Come organizzare le foto dei difetti dopo una ristrutturazione: tre inquadrature, date distinte, originali e copie, con un fascicolo di esempio.",
+    "category": "Privati",
+    "date": "13 Dicembre 2026",
+    "readTime": "11 min",
+    "author": "Studio Legale",
+    "authorKind": "Organization",
+    "cover": "from-navy to-navy-light",
+    "coverImage": "/images/guide/foto-difetti-ristrutturazione-fascicolo-cover.webp",
+    "coverAlt": "Una mano appoggia la foto di una stanza su un tavolo con documenti e metro, davanti a un ambiente in ristrutturazione",
+    "coverCaption": "Immagine illustrativa generata con IA. Non raffigura un caso reale.",
+    "intro": "Per documentare un difetto dopo lavori in casa, assegna un codice a ogni punto, collega foto, luogo e date, conserva gli originali e consegna al professionista un indice semplice. La scheda distingue osservazioni e ipotesi e non sostituisce un sopralluogo.",
+    "keywords": [
+      "foto difetti dopo ristrutturazione",
+      "fascicolo fotografico ristrutturazione",
+      "documentare difetti lavori in casa"
+    ],
+    "updatedAt": null
   }
 ];
