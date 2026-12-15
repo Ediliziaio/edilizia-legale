@@ -1,20 +1,20 @@
 import type { Article, ArticleMeta } from "../articles";
 
 export const meta: ArticleMeta = {
-  "slug": "consegna-chiavi-verifica-accettazione-appalto",
-  "title": "Consegna delle chiavi dopo i lavori: quando l’opera si considera accettata?",
-  "excerpt": "Consegna delle chiavi, verifica, accettazione e saldo nell’appalto privato: che cosa distingue gli eventi e come documentarli, con un esempio.",
-  "category": "Imprese",
-  "date": "15 Dicembre 2026",
-  "readTime": "11 min",
-  "author": "Studio Legale",
-  "authorKind": "Organization",
-  "cover": "from-navy to-navy-light",
-  "coverImage": "/images/guide/consegna-chiavi-verifica-accettazione-appalto-cover.webp",
-  "coverAlt": "Chiavi, planimetria e foglio di verifica accanto alla porta di un appartamento ristrutturato",
-  "coverCaption": "Immagine illustrativa generata con IA. Non raffigura un caso reale.",
-  "intro": "Ricevere le chiavi e accettare un’opera non sono sempre lo stesso fatto. Nell’appalto privato contano l’invito alla verifica, l’esito comunicato, le condizioni della consegna e le eventuali riserve. Il verbale va letto insieme al contratto e alle comunicazioni.",
-  "keywords": [
+  slug: "consegna-chiavi-verifica-accettazione-appalto",
+  title: "Consegna delle chiavi dopo i lavori: quando l’opera si considera accettata?",
+  excerpt: "Consegna delle chiavi, verifica, accettazione e saldo nell’appalto privato: che cosa distingue gli eventi e come documentarli, con un esempio.",
+  category: "Imprese",
+  date: "15 Dicembre 2026",
+  readTime: "11 min",
+  author: "Studio Legale",
+  authorKind: "Organization",
+  cover: "from-navy to-navy-light",
+  coverImage: "/images/guide/consegna-chiavi-verifica-accettazione-appalto-cover.webp",
+  coverAlt: "Chiavi, planimetria e foglio di verifica accanto alla porta di un appartamento ristrutturato",
+  coverCaption: "Immagine illustrativa generata con IA. Non raffigura un caso reale.",
+  intro: "Ricevere le chiavi e accettare un’opera non sono sempre lo stesso fatto. Nell’appalto privato contano l’invito alla verifica, l’esito comunicato, le condizioni della consegna e le eventuali riserve. Il verbale va letto insieme al contratto e alle comunicazioni.",
+  keywords: [
     "consegna chiavi accettazione lavori",
     "verifica opera articolo 1665",
     "verbale consegna chiavi appalto privato"
@@ -22,8 +22,8 @@ export const meta: ArticleMeta = {
 };
 
 export const seo = {
-  "seoTitle": "Consegna chiavi dopo i lavori: verifica e accettazione",
-  "metaDescription": "Consegna delle chiavi, verifica, accettazione e saldo nell’appalto privato: che cosa distingue gli eventi e come documentarli, con un esempio."
+  seoTitle: "Consegna chiavi dopo i lavori: verifica e accettazione",
+  metaDescription: "Consegna delle chiavi, verifica, accettazione e saldo nell’appalto privato: che cosa distingue gli eventi e come documentarli, con un esempio."
 };
 
 export const article: Article = {
