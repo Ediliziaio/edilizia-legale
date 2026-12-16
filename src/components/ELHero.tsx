@@ -23,22 +23,8 @@ export default function ELHero() {
   const [scene, setScene] = useState("");
   return (
     <section className="relative isolate overflow-hidden bg-navy text-white">
-      <div className="construction-scene" aria-hidden>
-        <img src="/images/guide/sal-non-pagato-cover.webp" alt="" {...{ fetchpriority: "high" }} />
-        {scene && <img key={scene} src={scene} alt="" className="scene-change" />}
-        <svg viewBox="0 0 500 450" fill="none" stroke="currentColor">
-          <path
-            pathLength="1"
-            d="M25 391H485 M69 419V54 M27 165L250 55L476 165 M250 16V405 M431 421V56 M69 391V145L250 55L431 145V391 M69 239L250 183L431 239 M69 324L250 299L431 324 M139 390V290L201 278V390 M306 164L380 194V243L306 222Z M306 280L380 298V350L306 340Z"
-          />
-          <path
-            pathLength="1"
-            d="M57 32H443 M65 38L74 26 M426 38L435 26 M460 142V405 M454 159L466 150 M454 396L466 387"
-          />
-        </svg>
-      </div>
       <div className="construction-shade absolute inset-0 -z-10" />
-      <div className="container mx-auto px-5 py-10 md:py-16 xl:py-20">
+      <div className="construction-layout container mx-auto px-5 py-7 md:py-12 lg:py-16 xl:py-20">
         <p className="flex items-center gap-3 text-gold text-xs font-bold uppercase tracking-[.16em]">
           <span className="gold-stroke w-9 h-0.5 bg-current" /> Diritto dell’edilizia
         </p>
@@ -47,6 +33,20 @@ export default function ELHero() {
           <br />
           <span className="text-gold">O pagati e mai finiti.</span>
         </h1>
+        <div className="construction-scene" aria-hidden>
+          <img src="/images/guide/sal-non-pagato-cover.webp" alt="" {...{ fetchpriority: "high" }} />
+          {scene && <img key={scene} src={scene} alt="" className="scene-change" />}
+          <svg viewBox="0 0 500 450" fill="none" stroke="currentColor">
+            <path
+              pathLength="1"
+              d="M25 391H485 M69 419V54 M27 165L250 55L476 165 M250 16V405 M431 421V56 M69 391V145L250 55L431 145V391 M69 239L250 183L431 239 M69 324L250 299L431 324 M139 390V290L201 278V390 M306 164L380 194V243L306 222Z M306 280L380 298V350L306 340Z"
+            />
+            <path
+              pathLength="1"
+              d="M57 32H443 M65 38L74 26 M426 38L435 26 M460 142V405 M454 159L466 150 M454 396L466 387"
+            />
+          </svg>
+        </div>
         <p className="mt-5 max-w-xl text-base md:text-xl leading-relaxed text-white/90">
           Assistiamo imprese e privati nelle controversie di cantiere. Partiamo dal contratto, dai pagamenti e
           dalle comunicazioni tra le parti.

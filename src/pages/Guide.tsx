@@ -171,7 +171,7 @@ const Guide = () => {
                     <span>Aggiornate <strong className="text-white/80">{aggiornamentoConPreposizione()}</strong></span>
                   </div>
                 </div>
-                <ELImageSlot eager id="guide-hero" tone="dark" className="hidden lg:flex rounded-2xl aspect-[4/3]" />
+                <ELImageSlot eager id="guide-hero" tone="dark" className="w-full max-lg:aspect-[2/1] max-lg:max-w-xl max-lg:mx-auto rounded-2xl lg:aspect-[4/3]" />
               </div>
             </div>
           </section>
