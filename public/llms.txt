@@ -15,6 +15,7 @@
 - [Il cliente contesta i lavori per non pagare: come si smonta la contestazione pretestuosa](https://www.edilizialegale.it/guide/committente-contesta-i-lavori): Il committente trattiene il saldo lamentando difetti? Proporzionalità della ritenuta, decadenza per i vizi apparenti, termini di denuncia già scaduti: come si valuta e si smonta una contestazione pretestuosa.
 - [Il committente è in concordato o liquidazione giudiziale: come l'impresa salva il salvabile](https://www.edilizialegale.it/guide/committente-in-crisi-liquidazione): Cantiere in corso, SAL maturati e un committente che deposita i libri in tribunale. Cosa succede al contratto d'appalto, come e quando insinuarsi al passivo, quali crediti hanno privilegio e perché i materiali in cantiere vanno rivendicati subito.
 - [Congruità della manodopera: come si giustifica un'incongruenza](https://www.edilizialegale.it/guide/congruita-manodopera-durc): Il DURC di congruità verifica se il costo del lavoro denunciato in cantiere raggiunge l'incidenza minima di categoria. Quando scatta l'incongruenza e come si giustifica in quindici giorni.
+- [Consegna delle chiavi dopo i lavori: quando l’opera si considera accettata?](https://www.edilizialegale.it/guide/consegna-chiavi-verifica-accettazione-appalto): Consegna delle chiavi, verifica, accettazione e saldo nell’appalto privato: che cosa distingue gli eventi e come documentarli, con un esempio.
 - [Il contratto d'appalto che protegge l'impresa: le dodici clausole che contano](https://www.edilizialegale.it/guide/contratto-appalto-impresa): A corpo o a misura, penale con tetto, collaudo con silenzio-assenso, varianti solo per iscritto, clausola risolutiva espressa: le dodici clausole che decidono chi sopporta i rischi del cantiere.
 - [Contratto di subappalto: le clausole che salvano l'artigiano](https://www.edilizialegale.it/guide/contratto-subappalto-clausole): Chi esegue il lavoro è l'ultimo a incassare e il primo a rischiare. Termini di pagamento certi, limiti al pay when paid, ritenute e penali speculari: le clausole da pretendere prima di firmare.
 - [DURC irregolare: come sbloccare pagamenti e gare prima che sia tardi](https://www.edilizialegale.it/guide/durc-irregolare): Hai ricevuto il preavviso di accertamento negativo? Hai quindici giorni per pagare, rateizzare o contestare. Cosa blocca davvero un DURC irregolare e come si regolarizza in tempo.
@@ -37,6 +38,7 @@
 - [Crepe da scavi e demolizioni: cosa fare quando il cantiere del vicino danneggia casa tua](https://www.edilizialegale.it/guide/danni-cantiere-vicino): Il cantiere accanto scava, demolisce, vibra — e sui tuoi muri compaiono crepe. Chi risponde tra impresa e committente, come si blocca un danno che avanza e perché le fotografie datate valgono più di dieci lettere.
 - [Difetti costruttivi in una casa nuova: cosa puoi pretendere e quanto tempo hai](https://www.edilizialegale.it/guide/difetti-costruttivi-casa-nuova): Crepe, infiltrazioni, distacchi in una casa appena comprata? La garanzia dell'art. 1669 c.c. dura dieci anni, ma la denuncia ha termini stretti: cosa puoi pretendere, da chi e con quali scadenze.
 - [Differenza tra art. 1667 e art. 1669 del codice civile: la tabella che chiarisce tutto](https://www.edilizialegale.it/guide/differenza-1667-1669): Vizi e difformità o gravi difetti? L'art. 1667 c.c. e l'art. 1669 c.c. hanno termini e legittimati diversi: la tabella comparativa e i casi pratici per capire quale norma vale nel tuo caso.
+- [Foto dei difetti dopo la ristrutturazione: costruisci un fascicolo leggibile](https://www.edilizialegale.it/guide/foto-difetti-ristrutturazione-fascicolo): Come organizzare le foto dei difetti dopo una ristrutturazione: tre inquadrature, date distinte, originali e copie, con un fascicolo di esempio.
 - [L'impresa ha abbandonato il cantiere: i cinque passi nell'ordine giusto](https://www.edilizialegale.it/guide/impresa-sparita-cantiere-abbandonato): Cantiere fermo e impresa irraggiungibile? Prima documenta lo stato dei lavori, poi diffida ad adempiere: i cinque passi nell'ordine giusto per far completare l'opera e recuperare acconti e danni.
 - [Lavori edili senza contratto scritto: cosa puoi ancora dimostrare e come](https://www.edilizialegale.it/guide/lavori-senza-contratto-scritto): L'appalto verbale è valido, ma quando il rapporto si rompe la partita si gioca tutta sulla prova: bonifici, messaggi, preventivi, testimoni. Cosa vale davanti a un giudice, cosa non vale, e come ricostruire un accordo che non è mai stato firmato.
 - [Mediazione obbligatoria nelle controversie edilizie: come funziona davvero](https://www.edilizialegale.it/guide/mediazione-obbligatoria-edilizia): La mediazione è obbligatoria solo in alcune materie: condominio, diritti reali, locazione, contratto d'opera. Sull'appalto no. Quando serve, quanto costa e cosa rischi se non partecipi.
@@ -49,6 +51,7 @@
 - [Ritardo nella consegna: come si calcola la penale e cosa puoi chiedere in più](https://www.edilizialegale.it/guide/ritardo-consegna-lavori): Il cantiere è in ritardo di mesi? Come si calcola la penale giornaliera, quali sospensioni l'impresa può scomputare, quando puoi chiedere l'affitto pagato nel frattempo e quando il ritardo permette di risolvere il contratto.
 - [Sconto in fattura promesso e mai applicato: cosa si può fare](https://www.edilizialegale.it/guide/sconto-in-fattura-non-applicato): L'impresa aveva promesso lo sconto in fattura, poi ha emesso fattura piena o ha lasciato il cantiere a metà. Quando è inadempimento, quali rimedi restano e come si recuperano gli acconti versati.
 - [Superbonus: l'Agenzia chiede i soldi a me, che sono solo il proprietario](https://www.edilizialegale.it/guide/superbonus-recupero-agenzia-privato): L'Agenzia notifica l'atto di recupero al beneficiario, non all'impresa. Perché accade, quando risponde davvero il privato, cosa lo tutela e come si costruisce la rivalsa verso chi ha sbagliato.
+- [Verifica dei lavori in corso: quando controllare e cosa mettere a verbale](https://www.edilizialegale.it/guide/verifica-lavori-in-corso-appalto-1662): Come verificare i lavori prima che finiscano: contratto, sopralluogo, misure e verbale. Che cosa distingue il rilievo dal termine dell’articolo 1662.
 - [Vizi nell'appalto condominiale: può agire anche il singolo condomino?](https://www.edilizialegale.it/guide/vizi-appalto-condominiale): I lavori sulle parti comuni sono venuti male e l'assemblea non decide. Quando può muoversi il singolo condomino, che cosa può chiedere e quali termini corrono anche senza delibera.
 
 ## Tributario — Fisco di cantiere e crediti d'imposta
@@ -107,3 +110,204 @@
 - [Lo studio](https://www.edilizialegale.it/studio)
 - [Conflitti di interesse](https://www.edilizialegale.it/studio/conflitti-di-interesse)
 - [Contatti](https://www.edilizialegale.it/contatti)
+
+
+## Assistenza sul territorio
+
+[Cerca per Comune](https://www.edilizialegale.it/territori)
+
+### [Piemonte](https://www.edilizialegale.it/territori/piemonte)
+
+- [Torino](https://www.edilizialegale.it/territori/piemonte/torino) — Subappalto e pagamenti parziali. Hai lavorato per la stessa impresa a Mirafiori e a Lingotto e ricevuto un unico bonifico?
+- [Novara](https://www.edilizialegale.it/territori/piemonte/novara) — Il committente trattiene il saldo per difetti. Il cliente trattiene tutto il saldo per difetti segnalati in una sola stanza?
+- [Cuneo](https://www.edilizialegale.it/territori/piemonte/cuneo) — Lavorazioni sospese e costi delle squadre. I mezzi a noleggio sono rimasti fermi anche dopo la ripresa dei lavori nel Cuneese?
+- [Asti](https://www.edilizialegale.it/territori/piemonte/asti) — Preventivo del tetto e opere impreviste. Nella cascina del Monferrato sono emersi danni al tetto solo dopo la rimozione dei coppi?
+- [Alessandria](https://www.edilizialegale.it/territori/piemonte/alessandria) — Forniture già pagate e cantiere abbandonato. Hai anticipato i materiali per una casa al Cristo ma il cantiere si è fermato?
+- [Biella](https://www.edilizialegale.it/territori/piemonte/biella) — Pavimento di un laboratorio tessile. Il rivestimento si solleva solo sotto i macchinari?
+- [Vercelli](https://www.edilizialegale.it/territori/piemonte/vercelli) — Piazzale agricolo e ristagni. Il piazzale resta allagato dopo il rifacimento delle pendenze?
+- [Verbania](https://www.edilizialegale.it/territori/piemonte/verbania) — Terrazza sul lago e locali sottostanti. Le macchie sono comparse dopo la posa della nuova ringhiera?
+- [Moncalieri](https://www.edilizialegale.it/territori/piemonte/moncalieri) — Garage interrato e infiltrazioni dalla rampa. L’acqua arriva dalla rampa o dalle pareti del box?
+- [Rivoli](https://www.edilizialegale.it/territori/piemonte/rivoli) — Serramenti di una casa in collina. Gli spifferi riguardano tutte le finestre o una sola facciata?
+- [Collegno](https://www.edilizialegale.it/territori/piemonte/collegno) — Riqualificazione di un complesso con più scale. Il cappotto è stato completato solo su alcune scale?
+- [Nichelino](https://www.edilizialegale.it/territori/piemonte/nichelino) — Ristrutturazione di un negozio in locazione. Chi doveva consegnare il locale pronto per l’allestimento?
+- [Settimo Torinese](https://www.edilizialegale.it/territori/piemonte/settimo-torinese) — Lucernari e copertura industriale. Il tetto del magazzino perde lungo i nuovi lucernari?
+- [Chieri](https://www.edilizialegale.it/territori/piemonte/chieri) — Recupero di una cascina e travi sostituite. Il prezzo includeva il recupero o la sostituzione delle travi?
+- [Pinerolo](https://www.edilizialegale.it/territori/piemonte/pinerolo) — Impianto di riscaldamento su due piani. Il piano superiore resta freddo dopo la sostituzione della caldaia?
+- [Ivrea](https://www.edilizialegale.it/territori/piemonte/ivrea) — Recupero di un ex laboratorio a uso ufficio. La trasformazione del laboratorio ha richiesto nuovi cablaggi?
+- [Alba](https://www.edilizialegale.it/territori/piemonte/alba) — Pavimento di una cantina nelle Langhe. Il pavimento della cantina si deteriora durante i lavaggi?
+- [Casale Monferrato](https://www.edilizialegale.it/territori/piemonte/casale-monferrato) — Ponteggio condiviso tra due imprese. A chi si riferiscono i giorni extra di noleggio?
+
+### [Campania](https://www.edilizialegale.it/territori/campania)
+
+- [Napoli](https://www.edilizialegale.it/territori/campania/napoli) — Acconti per una ristrutturazione interrotta. La ristrutturazione al Vomero è ferma e hai già pagato più acconti?
+- [Salerno](https://www.edilizialegale.it/territori/campania/salerno) — Infiltrazioni dopo il rifacimento dei balconi. Dopo i lavori sul balcone a Torrione sono comparse macchie al piano di sotto?
+- [Caserta](https://www.edilizialegale.it/territori/campania/caserta) — Appartamento consegnato con finiture diverse. Nell’appartamento a Caserta le finiture sono diverse da quelle della casa campione?
+- [Avellino](https://www.edilizialegale.it/territori/campania/avellino) — Isolamento del sottotetto in Irpinia. L’isolante copre anche i bordi del sottotetto?
+- [Benevento](https://www.edilizialegale.it/territori/campania/benevento) — Ampliamento di un fabbricato rurale. Quali opere erano comprese nell’accordo a voce?
+- [Giugliano in Campania](https://www.edilizialegale.it/territori/campania/giugliano-in-campania) — Piscina privata e perdita di livello. La piscina perde acqua dopo il collaudo?
+- [Torre del Greco](https://www.edilizialegale.it/territori/campania/torre-del-greco) — Parapetti sul fronte mare. Quali balconi mostrano già segni di corrosione?
+- [Pozzuoli](https://www.edilizialegale.it/territori/campania/pozzuoli) — Lesioni già presenti e nuovi lavori. Come distinguere le crepe precedenti da quelle segnalate oggi?
+- [Castellammare di Stabia](https://www.edilizialegale.it/territori/campania/castellammare-di-stabia) — Rifacimento di un terrazzo panoramico. La perdita è ricomparsa dopo la posa delle soglie?
+- [Aversa](https://www.edilizialegale.it/territori/campania/aversa) — Consegna di un appartamento con box separato. Hai ricevuto le chiavi di casa ma il box è ancora chiuso?
+
+### [Lombardia](https://www.edilizialegale.it/territori/lombardia)
+
+- [Milano](https://www.edilizialegale.it/territori/lombardia/milano) — Ritardo nella riapertura di un negozio. Il negozio sui Navigli è rimasto chiuso oltre la data concordata per la riapertura?
+- [Bergamo](https://www.edilizialegale.it/territori/lombardia/bergamo) — Subappalto e misure contestate. Le quantità riconosciute in subappalto coincidono con le misure rilevate a fine lotto?
+- [Brescia](https://www.edilizialegale.it/territori/lombardia/brescia) — Impianto sul capannone e mancato avvio. L’impianto del capannone in zona industriale è montato ma non è mai entrato in funzione?
+- [Monza](https://www.edilizialegale.it/territori/lombardia/monza) — Ritardo nella consegna di casa. Per il ritardo nella consegna a San Fruttuoso hai dovuto prorogare l’affitto?
+- [Como](https://www.edilizialegale.it/territori/lombardia/como) — Infissi su misura e spifferi. Da quali finestre della casa sul lago entra aria dopo la sostituzione?
+- [Varese](https://www.edilizialegale.it/territori/lombardia/varese) — Cappotto e ponti termici segnalati. Dopo il cappotto sono comparsi aloni lungo i bordi delle finestre?
+- [Pavia](https://www.edilizialegale.it/territori/lombardia/pavia) — Ristrutturazione per affitto a studenti. Le stanze erano pronte per l’inizio dei corsi?
+- [Mantova](https://www.edilizialegale.it/territori/lombardia/mantova) — Sostituzione degli scuri in centro storico. Gli scuri consegnati corrispondono al campione scelto?
+- [Cremona](https://www.edilizialegale.it/territori/lombardia/cremona) — Isolamento acustico di un laboratorio musicale. Quale prestazione acustica era stata promessa?
+- [Lecco](https://www.edilizialegale.it/territori/lombardia/lecco) — Accesso al cantiere su un pendio. La movimentazione dei materiali era già nel prezzo?
+- [Lodi](https://www.edilizialegale.it/territori/lombardia/lodi) — Impianto solare di un’azienda agricola. L’impianto si ferma solo in alcune fasce orarie?
+- [Sondrio](https://www.edilizialegale.it/territori/lombardia/sondrio) — Consolidamento di un muro di terrazzamento. Quanto è cambiata la lunghezza del muro dopo lo scavo?
+- [Busto Arsizio](https://www.edilizialegale.it/territori/lombardia/busto-arsizio) — Conversione di uno spazio produttivo. Quali lavorazioni sono rimaste fuori dall’ultimo pagamento?
+- [Sesto San Giovanni](https://www.edilizialegale.it/territori/lombardia/sesto-san-giovanni) — Cantiere in una torre residenziale. Il conteggio delle opere si ferma a un piano già completato?
+
+### [Valle d’Aosta](https://www.edilizialegale.it/territori/valle-daosta)
+
+- [Aosta](https://www.edilizialegale.it/territori/valle-daosta/aosta) — Caldaia sostituita con una pompa di calore. Come confrontare le prestazioni promesse con il primo inverno dopo la sostituzione della caldaia?
+
+### [Liguria](https://www.edilizialegale.it/territori/liguria)
+
+- [Genova](https://www.edilizialegale.it/territori/liguria/genova) — Infiltrazioni da una copertura condominiale. In un condominio a Marassi l’acqua è ricomparsa dopo due riparazioni del tetto?
+- [La Spezia](https://www.edilizialegale.it/territori/liguria/la-spezia) — Ritardi nella ristrutturazione di un ufficio portuale. Il cantiere si è fermato in attesa degli accessi?
+- [Savona](https://www.edilizialegale.it/territori/liguria/savona) — Infiltrazioni nella veranda sul lungomare. L’acqua entra solo con la pioggia di traverso?
+- [Imperia](https://www.edilizialegale.it/territori/liguria/imperia) — Recupero dei muri a secco di un oliveto. Il preventivo per le fasce sopra Oneglia includeva anche il trasporto della pietra?
+
+### [Trentino-Alto Adige](https://www.edilizialegale.it/territori/trentino-alto-adige)
+
+- [Trento](https://www.edilizialegale.it/territori/trentino-alto-adige/trento) — Extra richiesti per materiali diversi. Per il cantiere in Trentino è arrivato un materiale diverso con un prezzo superiore?
+- [Bolzano](https://www.edilizialegale.it/territori/trentino-alto-adige/bolzano) — Documenti di appalto in più lingue. Il capitolato italiano e l’offerta in tedesco descrivono la stessa lavorazione?
+
+### [Veneto](https://www.edilizialegale.it/territori/veneto)
+
+- [Venezia](https://www.edilizialegale.it/territori/veneto/venezia) — Trasporto dei materiali e costi aggiuntivi. Nel preventivo per un cantiere a Cannaregio era compreso il trasporto in barca fino alla fondamenta?
+- [Verona](https://www.edilizialegale.it/territori/veneto/verona) — Extra per demolizioni e smaltimenti. Il costo di smaltimento è cresciuto rispetto alle demolizioni previste a Borgo Roma?
+- [Padova](https://www.edilizialegale.it/territori/veneto/padova) — Stato di avanzamento e trattenute. Il pagamento dell’ultimo SAL a Padova tiene conto delle trattenute già effettuate?
+- [Treviso](https://www.edilizialegale.it/territori/veneto/treviso) — Restauro di un portico e spese aggiuntive. Il ripristino delle colonne era incluso nel rifacimento del portico?
+- [Vicenza](https://www.edilizialegale.it/territori/veneto/vicenza) — Illuminazione e vetrine di una gioielleria. La luce nelle vetrine del centro vicentino è diversa da quella del campione?
+- [Belluno](https://www.edilizialegale.it/territori/veneto/belluno) — Tetto in montagna e fermaneve. Le infiltrazioni nella casa sul Nevegal sono comparse al disgelo?
+- [Rovigo](https://www.edilizialegale.it/territori/veneto/rovigo) — Drenaggio di un magazzino nel Polesine. Dopo i lavori sul piazzale l’acqua supera ancora la soglia del deposito?
+
+### [Friuli Venezia Giulia](https://www.edilizialegale.it/territori/friuli-venezia-giulia)
+
+- [Trieste](https://www.edilizialegale.it/territori/friuli-venezia-giulia/trieste) — Crepe dopo un intervento sulla facciata. Le fessure sulla facciata a Barcola compaiono anche nelle immagini prima dei lavori?
+- [Udine](https://www.edilizialegale.it/territori/friuli-venezia-giulia/udine) — Interventi sull’impianto di riscaldamento. Quante volte è stato regolato il riscaldamento senza risolvere il problema?
+- [Pordenone](https://www.edilizialegale.it/territori/friuli-venezia-giulia/pordenone) — Linea di aspirazione in una falegnameria. Quali macchine doveva servire la nuova linea?
+- [Gorizia](https://www.edilizialegale.it/territori/friuli-venezia-giulia/gorizia) — Fornitura transfrontaliera di infissi. Il fornitore di Nova Gorica e il posatore a Gorizia usano codici diversi per le finestre?
+
+### [Emilia-Romagna](https://www.edilizialegale.it/territori/emilia-romagna)
+
+- [Bologna](https://www.edilizialegale.it/territori/emilia-romagna/bologna) — Contestazioni tra impresa e committente. Quali contestazioni sul cantiere in Bolognina sono ancora aperte dopo i ripristini?
+- [Parma](https://www.edilizialegale.it/territori/emilia-romagna/parma) — Pavimentazione e lavori di ripristino. La ditta propone di rifare una parte del pavimento o l’intera superficie?
+- [Modena](https://www.edilizialegale.it/territori/emilia-romagna/modena) — Saldo di opere eseguite senza ordine firmato. Chi ha chiesto le opere aggiuntive nel laboratorio e come è stato concordato il compenso?
+- [Rimini](https://www.edilizialegale.it/territori/emilia-romagna/rimini) — Riapertura di una struttura ricettiva. Quali camere dell’hotel a Marina Centro erano pronte per le prime prenotazioni?
+- [Ferrara](https://www.edilizialegale.it/territori/emilia-romagna/ferrara) — Umidità in una casa con corte interna. Dove sono ricomparsi gli aloni dopo il rifacimento degli intonaci?
+- [Reggio Emilia](https://www.edilizialegale.it/territori/emilia-romagna/reggio-emilia) — Pavimentazione di un caseificio. Nel caseificio reggiano il rivestimento si stacca vicino alle canaline di lavaggio?
+- [Piacenza](https://www.edilizialegale.it/territori/emilia-romagna/piacenza) — Baie di carico in un polo logistico. Il saldo riguarda tutte le pedane di carico o solo quelle ancora da provare?
+- [Ravenna](https://www.edilizialegale.it/territori/emilia-romagna/ravenna) — Rifacimento di uno stabilimento balneare. A Marina di Ravenna la passerella era finita ma le cabine erano ancora inutilizzabili?
+- [Forlì](https://www.edilizialegale.it/territori/emilia-romagna/forli) — Ripristino di un piano terra dopo un allagamento. Per il locale a Forlì sono state addebitate più giornate di asciugatura del previsto?
+- [Cesena](https://www.edilizialegale.it/territori/emilia-romagna/cesena) — Coibentazione delle celle per la frutta. La cella del magazzino ortofrutticolo cesenate è stata provata a vuoto o a pieno carico?
+
+### [Toscana](https://www.edilizialegale.it/territori/toscana)
+
+- [Firenze](https://www.edilizialegale.it/territori/toscana/firenze) — Serramenti su misura in un edificio esistente. Le misure delle finestre in Oltrarno sono cambiate dopo il rifacimento delle spallette?
+- [Pisa](https://www.edilizialegale.it/territori/toscana/pisa) — Difetti emersi durante il sopralluogo finale. Quali difetti sono emersi durante la visita finale all’appartamento a Cisanello?
+- [Lucca](https://www.edilizialegale.it/territori/toscana/lucca) — Trasporto dei materiali dentro le mura. Quanti viaggi erano inclusi per raggiungere il cantiere?
+- [Siena](https://www.edilizialegale.it/territori/toscana/siena) — Rifacimento di una scala in pietra. Quali gradini dovevano essere recuperati e quali sostituiti?
+- [Livorno](https://www.edilizialegale.it/territori/toscana/livorno) — Risanamento di una facciata vicino al mare. Le parti già riprese sono tornate a deteriorarsi?
+- [Arezzo](https://www.edilizialegale.it/territori/toscana/arezzo) — Impianto di aspirazione in un laboratorio orafo. Chi ha richiesto le bocchette aggiunte ai banchi del laboratorio aretino?
+- [Prato](https://www.edilizialegale.it/territori/toscana/prato) — Fermata dei telai per lavori all’impianto elettrico. Nel reparto tessile al Macrolotto il fermo è durato più del fine settimana concordato?
+- [Pistoia](https://www.edilizialegale.it/territori/toscana/pistoia) — Rifacimento dell’irrigazione in un vivaio. Il preventivo del vivaio pistoiese comprendeva anche le nuove file di piante?
+- [Grosseto](https://www.edilizialegale.it/territori/toscana/grosseto) — Lavori a lotti in un agriturismo della Maremma. L’impresa ha terminato il casale ma lasciato aperti i lavori negli annessi?
+- [Massa](https://www.edilizialegale.it/territori/toscana/massa) — Facciata di un condominio a Marina di Massa. Il distacco riguarda il rivestimento in pietra o la finitura sottostante?
+- [Carrara](https://www.edilizialegale.it/territori/toscana/carrara) — Lastre di marmo e sfridi di taglio. Il laboratorio di Carrara ha fatturato la lastra intera oppure i pezzi finiti della scala?
+
+### [Umbria](https://www.edilizialegale.it/territori/umbria)
+
+- [Perugia](https://www.edilizialegale.it/territori/umbria/perugia) — Pagamenti senza fattura di saldo. Come ricostruire gli acconti se manca il riepilogo finale dell’impresa?
+- [Terni](https://www.edilizialegale.it/territori/umbria/terni) — Montaggio di carpenteria in uno stabilimento. Le ore di attesa all’ingresso dello stabilimento ternano sono comprese nel compenso?
+
+### [Marche](https://www.edilizialegale.it/territori/marche)
+
+- [Ancona](https://www.edilizialegale.it/territori/marche/ancona) — Danni durante la ristrutturazione del vicino. Le crepe coincidono con la parete confinante con il cantiere del vicino?
+- [Pesaro](https://www.edilizialegale.it/territori/marche/pesaro) — Arredi su misura nella ristrutturazione di un hotel. Il montaggio si è fermato per le misure delle camere?
+- [Urbino](https://www.edilizialegale.it/territori/marche/urbino) — Adeguamento di un appartamento universitario. A Urbino la cucina condivisa era pronta all’arrivo degli studenti?
+- [Macerata](https://www.edilizialegale.it/territori/marche/macerata) — Isolamento acustico di una sala prove. La sala prove a Macerata è stata misurata prima o dopo la posa delle porte acustiche?
+- [Fermo](https://www.edilizialegale.it/territori/marche/fermo) — Riconversione di un calzaturificio. Nel laboratorio del Fermano la disposizione delle postazioni è cambiata a lavori avviati?
+- [Ascoli Piceno](https://www.edilizialegale.it/territori/marche/ascoli-piceno) — Ripristino di una facciata in travertino. La pulitura del travertino nel centro di Ascoli ha dato risultati diversi dalla prova iniziale?
+
+### [Lazio](https://www.edilizialegale.it/territori/lazio)
+
+- [Roma](https://www.edilizialegale.it/territori/lazio/roma) — Impresa e lavori sulle parti comuni. I lavori nel condominio a Monteverde comprendevano anche i balconi dei singoli appartamenti?
+- [Latina](https://www.edilizialegale.it/territori/lazio/latina) — Copertura di un deposito nell’Agro Pontino. Le perdite riguardano il vecchio tetto o l’ampliamento?
+- [Frosinone](https://www.edilizialegale.it/territori/lazio/frosinone) — Accesso a un garage su strada in pendenza. La rampa del nuovo garage nella parte alta di Frosinone rende difficile l’ingresso?
+- [Viterbo](https://www.edilizialegale.it/territori/lazio/viterbo) — Recupero di una copertura nel quartiere San Pellegrino. Le macchie nella casa di San Pellegrino compaiono intorno al camino o lungo la gronda?
+- [Rieti](https://www.edilizialegale.it/territori/lazio/rieti) — Riscaldamento di una casa al Terminillo. Quanto tempo impiega la casa a scaldarsi dopo una settimana senza ospiti?
+
+### [Abruzzo](https://www.edilizialegale.it/territori/abruzzo)
+
+- [L’Aquila](https://www.edilizialegale.it/territori/abruzzo/laquila) — Stati di avanzamento da riconciliare. Una lavorazione compare sia nel riepilogo del lotto sia nel totale della ricostruzione?
+- [Pescara](https://www.edilizialegale.it/territori/abruzzo/pescara) — Condominio e contestazioni sul rifacimento esterno. Quali parti del prospetto verso la riviera sono rimaste incomplete?
+- [Teramo](https://www.edilizialegale.it/territori/abruzzo/teramo) — Rifacimento della stalla e opere residue. Per l’azienda sulle colline teramane quali box erano pronti alla consegna?
+- [Chieti](https://www.edilizialegale.it/territori/abruzzo/chieti) — Pavimento tecnico negli uffici di Chieti Scalo. I pannelli si muovono solo nei punti in cui sono stati aggiunti i cavi?
+
+### [Molise](https://www.edilizialegale.it/territori/molise)
+
+- [Campobasso](https://www.edilizialegale.it/territori/molise/campobasso) — Fattura superiore al preventivo. Il prezzo finale è aumentato per le quantità oppure per le tariffe applicate?
+- [Isernia](https://www.edilizialegale.it/territori/molise/isernia) — Consolidamento di una scala in pietra. Durante il recupero della casa nel centro di Isernia sono state aggiunte opere sui pianerottoli?
+
+### [Puglia](https://www.edilizialegale.it/territori/puglia)
+
+- [Bari](https://www.edilizialegale.it/territori/puglia/bari) — Fotovoltaico consegnato ma inattivo. Per il fotovoltaico sul tetto a Poggiofranco manca il collaudo o l’attivazione?
+- [Lecce](https://www.edilizialegale.it/territori/puglia/lecce) — Umidità e prove fotografiche dei difetti. Come documentare gli aloni sulla volta della casa nel centro storico nel corso dei mesi?
+- [Taranto](https://www.edilizialegale.it/territori/puglia/taranto) — Corrosione della carpenteria su un capannone. Quali elementi metallici erano compresi nel trattamento protettivo?
+- [Brindisi](https://www.edilizialegale.it/territori/puglia/brindisi) — Impianto fotovoltaico e ampliamento del magazzino. Il preventivo includeva anche i pannelli sulla nuova ala?
+- [Foggia](https://www.edilizialegale.it/territori/puglia/foggia) — Silos e piazzale per la raccolta del grano. Il centro di stoccaggio nel Tavoliere era accessibile ai camion all’inizio della mietitura?
+- [Andria](https://www.edilizialegale.it/territori/puglia/andria) — Adeguamento di un frantoio prima della molitura. Chi doveva predisporre gli scarichi della nuova linea del frantoio andriese?
+- [Barletta](https://www.edilizialegale.it/territori/puglia/barletta) — Rifacimento delle vetrine di un outlet. Le vetrine del punto vendita a Barletta sono arrivate in due lotti con tonalità differenti?
+- [Trani](https://www.edilizialegale.it/territori/puglia/trani) — Pavimentazione in pietra sul porto. La finitura del dehors a Trani corrisponde a quella scelta in laboratorio?
+
+### [Basilicata](https://www.edilizialegale.it/territori/basilicata)
+
+- [Potenza](https://www.edilizialegale.it/territori/basilicata/potenza) — Isolamento termico e finiture incomplete. Dove si interrompe l’isolamento della facciata e dove manca solo il colore?
+- [Matera](https://www.edilizialegale.it/territori/basilicata/matera) — Recupero di un ambiente scavato nel tufo. Quali opere sono state aggiunte dopo la rimozione dei rivestimenti?
+
+### [Calabria](https://www.edilizialegale.it/territori/calabria)
+
+- [Catanzaro](https://www.edilizialegale.it/territori/calabria/catanzaro) — Consegna di un immobile nuovo. Quali difetti della casa nuova a Lido erano visibili già al ritiro delle chiavi?
+- [Reggio Calabria](https://www.edilizialegale.it/territori/calabria/reggio-calabria) — Difetti del lastrico e scarichi. Dove si ferma l’acqua sul lastrico rispetto alle bocchette di scarico?
+- [Cosenza](https://www.edilizialegale.it/territori/calabria/cosenza) — Accessi e demolizioni nel centro storico. Il trasporto delle macerie ha rallentato tutto il cantiere?
+- [Crotone](https://www.edilizialegale.it/territori/calabria/crotone) — Fotovoltaico sul tetto di un deposito costiero. Dopo l’ampliamento del deposito a Crotone la produzione è diminuita solo su una falda?
+- [Vibo Valentia](https://www.edilizialegale.it/territori/calabria/vibo-valentia) — Rifacimento degli ormeggi a Vibo Marina. Il conteggio delle lavorazioni sul pontile include gli elementi già consegnati a terra?
+
+### [Sicilia](https://www.edilizialegale.it/territori/sicilia)
+
+- [Palermo](https://www.edilizialegale.it/territori/sicilia/palermo) — Pavimentazione difettosa dopo il trasloco. Il pavimento dell’appartamento a Palermo era segnato già prima del trasloco?
+- [Catania](https://www.edilizialegale.it/territori/sicilia/catania) — Cantieri confinanti e lesioni sui muri. Quando sono comparse le lesioni rispetto agli scavi nel lotto accanto?
+- [Messina](https://www.edilizialegale.it/territori/sicilia/messina) — Consegne di infissi attraverso lo Stretto. Quando sono arrivati i serramenti risultati danneggiati?
+- [Siracusa](https://www.edilizialegale.it/territori/sicilia/siracusa) — Ristrutturazione di una casa vacanze a Ortigia. Quali ambienti erano utilizzabili quando l’impresa ha lasciato il cantiere?
+- [Ragusa](https://www.edilizialegale.it/territori/sicilia/ragusa) — Recupero di una casa a Ibla. La salita dei materiali lungo le scale di Ibla era compresa nel prezzo del trasporto?
+- [Trapani](https://www.edilizialegale.it/territori/sicilia/trapani) — Risanamento di un magazzino vicino alle saline. Su quali pareti sono riaffiorate le macchie dopo il rifacimento dell’intonaco?
+- [Agrigento](https://www.edilizialegale.it/territori/sicilia/agrigento) — Consegna di alloggi turistici a San Leone. Il gestore ha ricevuto le chiavi di tutte le unità o soltanto degli spazi comuni?
+- [Caltanissetta](https://www.edilizialegale.it/territori/sicilia/caltanissetta) — Recupero di una cisterna sotto il cortile. Il consolidamento della cisterna è comparso nel conto finale dopo la demolizione del cortile?
+- [Enna](https://www.edilizialegale.it/territori/sicilia/enna) — Facciata di un edificio tra due quote stradali. Per il palazzo a Enna Alta i due prospetti hanno lo stesso numero di piani visibili?
+
+### [Sardegna](https://www.edilizialegale.it/territori/sardegna)
+
+- [Cagliari](https://www.edilizialegale.it/territori/sardegna/cagliari) — Saldo richiesto prima del sopralluogo. Chi ha visto l’immobile a Stampace prima della richiesta del saldo?
+- [Sassari](https://www.edilizialegale.it/territori/sardegna/sassari) — Contabilità dei lavori seguiti da fuori sede. Come controllare a distanza i lavori fatturati per la casa nel Sassarese?
+- [Olbia](https://www.edilizialegale.it/territori/sardegna/olbia) — Manutenzione di una seconda casa prima dell’estate. Chi ha verificato i lavori mentre eri fuori dalla Gallura?
+- [Nuoro](https://www.edilizialegale.it/territori/sardegna/nuoro) — Sostituzione degli infissi a Santu Predu. I nuovi telai seguono le aperture irregolari della casa nel centro di Nuoro?
+- [Oristano](https://www.edilizialegale.it/territori/sardegna/oristano) — Sistemazione degli accessi a un fondo agricolo. Dopo i lavori nell’Oristanese i trattori riescono ancora a girare all’ingresso del fondo?
+- [Carbonia](https://www.edilizialegale.it/territori/sardegna/carbonia) — Copertura di un gruppo di case a schiera. Il lavoro a Carbonia riguardava una sola abitazione o la linea di gronda comune?
+- [Iglesias](https://www.edilizialegale.it/territori/sardegna/iglesias) — Recupero di un edificio minerario. Quali ambienti del complesso nell’Iglesiente sono rimasti inaccessibili durante il recupero?
+- [Tempio Pausania](https://www.edilizialegale.it/territori/sardegna/tempio-pausania) — Rivestimento in granito della Gallura. Il granito consegnato a Tempio proviene dallo stesso lotto scelto per il campione?
+- [Lanusei](https://www.edilizialegale.it/territori/sardegna/lanusei) — Scavi su un terreno in pendenza in Ogliastra. Il conto dello scavo a Lanusei distingue la terra dalla roccia rimossa?
+- [Tortolì](https://www.edilizialegale.it/territori/sardegna/tortoli) — Ampliamento di una struttura ad Arbatax. Gli alloggi nuovi erano finiti ma il collegamento ai servizi della struttura era ancora chiuso?
+- [Sanluri](https://www.edilizialegale.it/territori/sardegna/sanluri) — Ristrutturazione di una casa in terra cruda. La ripresa dei muri in ladiri a Sanluri era prevista prima della rimozione dell’intonaco?
+- [Villacidro](https://www.edilizialegale.it/territori/sardegna/villacidro) — Impianto di irrigazione in un agrumeto. La prova dell’impianto a Villacidro ha incluso anche i filari più alti?

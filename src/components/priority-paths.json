@@ -1,21 +1,50 @@
 {
-  "title": "Un problema nel lavoro edile: ricostruisci i riferimenti",
-  "intro": "Contratto, documenti di avanzamento e comunicazioni aiutano a descrivere la situazione. Le guide orientano le domande; la valutazione del rapporto concreto richiede il confronto con il professionista competente.",
+  "title": "Quali documenti preparare?",
+  "intro": "Scegli la tua situazione e spunta quello che hai già. Le spunte restano su questa pagina e non vengono inviate allo studio.",
   "links": [
     {
-      "href": "/guide/sal-non-pagato",
-      "title": "Raccogli i riferimenti del SAL non pagato",
-      "description": "Distingui documenti, scadenze e riscontri prima di discutere il caso."
+      "title": "Ho emesso un SAL e aspetto il pagamento",
+      "description": "Ricostruisci i lavori eseguiti e le somme ancora da incassare.",
+      "items": [
+        "Contratto e scadenze di pagamento",
+        "Stato di avanzamento lavori e verbali",
+        "Fatture, bonifici e solleciti"
+      ],
+      "action": "Guida al SAL non pagato",
+      "href": "/guide/sal-non-pagato"
     },
     {
-      "href": "/guide/difetti-costruttivi-casa-nuova",
-      "title": "Descrivi i difetti osservati",
-      "description": "Collega il problema ai documenti e ai chiarimenti da richiedere."
+      "title": "Ho trovato difetti nella casa nuova",
+      "description": "Metti in ordine le date, dalla consegna alle prime segnalazioni.",
+      "items": [
+        "Atto di acquisto e verbale di consegna",
+        "Foto datate dei difetti",
+        "Messaggi inviati al costruttore e risposte"
+      ],
+      "action": "Guida ai difetti costruttivi",
+      "href": "/guide/difetti-costruttivi-casa-nuova"
     },
     {
-      "href": "/domande-frequenti/subappaltatore-puo-chiedere-soldi-committente",
-      "title": "Approfondisci il rapporto di subappalto",
-      "description": "Leggi la domanda frequente distinguendo il quadro generale dalle condizioni del rapporto."
+      "title": "Ho lavorato in subappalto",
+      "description": "Annota chi ha commissionato i lavori e chi ha confermato gli importi.",
+      "items": [
+        "Subappalto e ordini di lavoro",
+        "Rapportini e verbali firmati",
+        "Fatture emesse e pagamenti ricevuti"
+      ],
+      "action": "Leggi la risposta sul subappalto",
+      "href": "/domande-frequenti/subappaltatore-puo-chiedere-soldi-committente"
+    },
+    {
+      "title": "Il cantiere è fermo",
+      "description": "Individua la data dell’ultimo intervento e cosa manca per finire.",
+      "items": [
+        "Preventivo e calendario dei lavori",
+        "Ricevute degli acconti",
+        "Foto del cantiere e ultime comunicazioni"
+      ],
+      "action": "Guida al cantiere abbandonato",
+      "href": "/guide/impresa-sparita-cantiere-abbandonato"
     }
   ]
 }

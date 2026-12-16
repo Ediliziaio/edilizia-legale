@@ -178,6 +178,12 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.edilizialegale.it/guide/consegna-chiavi-verifica-accettazione-appalto</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.edilizialegale.it/guide/contenzioso-fotovoltaico</loc>
     <lastmod>2026-08-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -376,6 +382,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.edilizialegale.it/guide/foto-difetti-ristrutturazione-fascicolo</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.edilizialegale.it/images/guide/foto-difetti-ristrutturazione-fascicolo-cover.webp</image:loc>
+      <image:title>Copertina di «Foto dei difetti dopo la ristrutturazione: costruisci un fascicolo leggibile»</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.edilizialegale.it/guide/fotovoltaico-non-produce</loc>
     <lastmod>2026-08-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -554,6 +570,12 @@
       <image:loc>https://www.edilizialegale.it/images/guide/parquet-posato-male-2.webp</image:loc>
       <image:title>Tecnico che preleva un campione di massetto per la prova dell'umidità con il metodo al carburo di calcio</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://www.edilizialegale.it/guide/pec-appalto-edile-ricevute-allegati</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.edilizialegale.it/guide/piscina-difetti-costruttore</loc>
@@ -896,6 +918,12 @@
       <image:loc>https://www.edilizialegale.it/images/guide/varianti-in-corso-opera-2.webp</image:loc>
       <image:title>Giornale dei lavori aperto, con l'annotazione della lavorazione e la firma del DL</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://www.edilizialegale.it/guide/verifica-lavori-in-corso-appalto-1662</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.edilizialegale.it/guide/vizi-appalto-condominiale</loc>

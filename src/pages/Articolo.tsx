@@ -1,5 +1,7 @@
+import GuideCities from "@/components/GuideCities";
+import ReadingBar from "@/components/ReadingBar";
 import { useState, useEffect, type ReactNode } from "react";
-import { useParams, Link, Navigate } from "react-router-dom";
+import { useLoaderData, useParams, Link, Navigate } from "react-router-dom";
 import SEO from "@/components/SEO";
 import GooglePreferiti from "@/components/GooglePreferiti";
 import ELHeader from "@/components/ELHeader";
@@ -11,7 +13,6 @@ import {
   Calendar,
   Clock,
   User,
-  ArrowLeft,
   ArrowRight,
   BookOpen,
   Info,
@@ -33,7 +34,6 @@ import {
   BadgeCheck,
 } from "lucide-react";
 import { articlesMeta, getArticleMeta, getRelated, toISODate, type Block, type Article, type ArticleMeta } from "@/data/articles";
-import { getArticleContent } from "@/data/articlesContent";
 import { getArticleSeo } from "@/data/articleSeo";
 import { getFaqPerGuida } from "@/data/faq";
 import { getArticleImage } from "@/data/articleImages";
@@ -92,7 +92,7 @@ const renderBlock = (block: Block, i: number) => {
   switch (block.type) {
     case "h2":
       return (
-        <h2 key={i} id={block.id} className="text-2xl md:text-3xl font-bold text-navy mt-12 mb-5 leading-tight scroll-mt-24">
+        <h2 key={i} id={block.id} tabIndex={-1} className="text-2xl md:text-3xl font-bold text-navy mt-12 mb-5 leading-tight scroll-mt-36">
           {soloTesto(block.text)}
         </h2>
       );
@@ -478,7 +478,7 @@ const Sidebar = ({ article, related, onOpenContact }: SidebarProps) => {
   const allCategories = Array.from(new Set(articlesMeta.map((a) => a.category)));
 
   return (
-    <aside className="lg:sticky lg:top-24 space-y-5 self-start max-h-[calc(100vh-7rem)] overflow-y-auto pr-1">
+    <aside className="lg:sticky lg:top-36 space-y-5 self-start lg:max-h-[calc(100vh-10rem)] lg:overflow-y-auto pr-1">
       {/* Primary CTA card */}
       <div className="bg-gradient-to-br from-navy to-navy-light text-white rounded-2xl p-5 lg:p-6 shadow-card relative overflow-hidden">
         <div className="absolute top-0 right-0 w-24 h-24 rounded-full bg-gold/15 blur-2xl pointer-events-none" aria-hidden="true" />
@@ -691,21 +691,14 @@ const Articolo = () => {
   const [isContactOpen, setIsContactOpen] = useState(false);
   const openContact = () => setIsContactOpen(true);
 
-  if (!slug) return <Navigate to="/guide" replace />;
-  // Full content is available synchronously so the article body is present in the
-  // prerendered static HTML (SSG) — crawlers and AI engines read it without JS.
-  const article = getArticleContent(slug);
-  if (!article) return <Navigate to="/guide" replace />;
+  const article = useLoaderData() as Article | null;
+  if (!slug || !article) return <Navigate to="/guide" replace />;
 
   const related = getRelated(slug, 3);
   // Le domande frequenti che fanno capo a questa guida: il link dalla guida
   // alla pagina domanda mancava del tutto, e lasciava quelle pagine con un
   // solo link interno in entrata.
   const domande = getFaqPerGuida(article.slug);
-  const toc = article.content.filter(
-    (b): b is { type: "h2"; text: string; id?: string } & { id: string } =>
-      b.type === "h2" && typeof b.id === "string" && b.id.length > 0,
-  );
   // `updatedAt` (data reale dell'ultima revisione) vive solo nell'indice generato
   // in build, non nel modulo dell'articolo: va unito qui, altrimenti dateModified
   // ricadrebbe sulla data di pubblicazione.
@@ -754,7 +747,7 @@ const Articolo = () => {
         <main id="contenuto" className="flex-1">
           {/* Article Hero — navy band; l'intro è il blocco di risposta diretta */}
           <section className="bg-navy text-white border-b border-white/10">
-            <div className="container mx-auto px-4 py-10 lg:py-14">
+            <div className="container mx-auto px-4 py-6 lg:py-14">
               {/* Briciole visibili: lo schema BreadcrumbList dichiarava un
                   percorso che in pagina non esisteva. Ora sono la stessa cosa,
                   e danno a Google due link interni contestuali in piu'. */}
@@ -772,8 +765,8 @@ const Articolo = () => {
                       {article.category}
                     </Link>
                   </li>
-                  <li aria-hidden="true" className="text-white/30">/</li>
-                  <li aria-current="page" className="text-white/85 max-w-full truncate">{article.title}</li>
+                  <li aria-hidden="true" className="hidden lg:block text-white/30">/</li>
+                  <li aria-current="page" className="hidden lg:block text-white/85 max-w-full truncate">{article.title}</li>
                 </ol>
               </nav>
               <div className="grid lg:grid-cols-[1.35fr_1fr] gap-8 lg:gap-12 items-center">
@@ -786,56 +779,34 @@ const Articolo = () => {
                   <span className="text-sm text-white/60 flex items-center gap-1.5"><Clock className="w-4 h-4" /> {article.readTime}</span>
                   <span className="text-sm text-white/60 flex items-center gap-1.5"><User className="w-4 h-4" /> {article.author}</span>
                 </div>
-                <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-6">
+                <h1 id="inizio-guida" tabIndex={-1} className="scroll-mt-28 text-3xl md:text-4xl lg:text-5xl font-bold leading-tight mb-6">
                   {article.title}
                 </h1>
                 <div className="bg-white/5 border-l-4 border-gold rounded-r-xl p-5 lg:p-6">
-                  <p data-speakable className="text-lg lg:text-xl text-white/90 leading-relaxed">
+                  <p data-speakable className="text-base lg:text-xl text-white/90 leading-relaxed">
                     {article.intro}
                   </p>
                 </div>
-                <GooglePreferiti />
                 </div>
-                <div className="hidden lg:block">
-                  <ArticleCover article={article} eager className="rounded-2xl aspect-[4/3] shadow-soft" />
+                <div className="scene-change overflow-hidden rounded-2xl">
+                  <ArticleCover article={article} eager className="rounded-2xl aspect-[2/1] lg:aspect-[4/3] shadow-soft" />
                   {article.coverCaption && <p className="mt-2 text-xs text-white/75">{article.coverCaption}</p>}
                 </div>
               </div>
             </div>
           </section>
 
+          <ReadingBar key={slug} content={article.content} />
           {/* Body with sidebar */}
           <section className="py-12 lg:py-16 bg-white">
             <div className="container mx-auto px-4">
               <div className="grid lg:grid-cols-[1fr_320px] gap-8 lg:gap-12 max-w-7xl mx-auto">
                 {/* Main content */}
                 <div className="min-w-0">
-                  {/* Indice su mobile: la sidebar è nascosta sotto lg, e senza
-                      questo una guida da 3.000 parole non ha navigazione dove
-                      arriva la maggior parte del traffico. */}
-                  {toc.length > 2 && (
-                    <details className="lg:hidden group mb-8 bg-muted/40 border border-border rounded-xl px-5">
-                      <summary className="flex items-center justify-between gap-4 cursor-pointer list-none py-4 font-bold text-navy [&::-webkit-details-marker]:hidden">
-                        <span className="flex items-center gap-2">
-                          <List className="w-4 h-4 text-gold-dark" /> In questa guida
-                        </span>
-                        <ChevronDown className="w-4 h-4 shrink-0 transition-transform group-open:rotate-180" />
-                      </summary>
-                      <ol className="pb-4 space-y-2 list-decimal pl-5 marker:text-gold-dark marker:font-bold">
-                        {toc.map((h) => (
-                          <li key={h.id}>
-                            <a href={`#${h.id}`} className="text-foreground/75 hover:text-gold-dark leading-snug">
-                              {soloTesto(h.text)}
-                            </a>
-                          </li>
-                        ))}
-                      </ol>
-                    </details>
-                  )}
-
                   <article data-editorial-body>{article.content.map(renderBlock)}</article>
 
                   <ArticleSources content={article.content} />
+                  <GuideCities slug={article.slug} />
 
                   {domande.length > 0 && (
                     <section className="mt-12 border border-border rounded-2xl overflow-hidden">
@@ -889,6 +860,7 @@ const Articolo = () => {
                     </div>
                   </div>
 
+                  <GooglePreferiti />
                   {/* Disclaimer */}
                   <p className="text-xs text-foreground/50 mt-10 leading-relaxed">
                     <strong>Disclaimer.</strong> Il presente articolo ha carattere meramente informativo. Non costituisce parere legale o fiscale né sostituisce in alcun modo una consulenza personalizzata. La normativa è in costante evoluzione: per applicazioni concrete è necessario rivolgersi a un professionista abilitato.

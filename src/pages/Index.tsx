@@ -1,13 +1,12 @@
 import { PriorityPaths } from "@/components/PriorityPaths";
-import { useState, useRef, useEffect, lazy, Suspense } from "react";
+import { useState } from "react";
 import SEO from "@/components/SEO";
 import ELHeader from "@/components/ELHeader";
 import ELHero from "@/components/ELHero";
 import ELTrustStrip from "@/components/ELTrustStrip";
 import ELStats from "@/components/ELStats";
 import ELProblemSolution from "@/components/ELProblemSolution";
-// Lazy: recharts (~500 kB) resta fuori dal bundle iniziale della home.
-const ELDeadlinesChart = lazy(() => import("@/components/ELDeadlinesChart"));
+import ELDeadlinesChart from "@/components/ELDeadlinesChart";
 import ELServicesCards from "@/components/ELServicesCards";
 import ELVerticali from "@/components/ELVerticali";
 import ELProcessFlow from "@/components/ELProcessFlow";
@@ -26,27 +25,6 @@ const Index = () => {
   const openContact = () => setIsContactOpen(true);
   const closeContact = () => setIsContactOpen(false);
 
-  // Il grafico usa recharts (~360 kB): senza questo cancello il chunk partiva
-  // al primo paint della home anche se la sezione sta molto sotto la piega.
-  // Si scarica solo quando il visitatore le si avvicina.
-  const chartRef = useRef<HTMLDivElement>(null);
-  const [chartVicino, setChartVicino] = useState(false);
-  useEffect(() => {
-    const el = chartRef.current;
-    if (!el) return;
-    const obs = new IntersectionObserver(
-      ([e]) => {
-        if (e.isIntersecting) {
-          setChartVicino(true);
-          obs.disconnect();
-        }
-      },
-      { rootMargin: "600px" },
-    );
-    obs.observe(el);
-    return () => obs.disconnect();
-  }, []);
-
   return (
     <>
       <SEO
@@ -63,20 +41,12 @@ const Index = () => {
 
         <main id="contenuto" className="flex-1">
           <ELHero />
-        <PriorityPaths />
+          <PriorityPaths />
           <ELTrustStrip />
           <ELStats />
           <ELProblemSolution />
           <ELServicesCards />
-          <div ref={chartRef}>
-            {chartVicino ? (
-              <Suspense fallback={<div className="min-h-[400px]" aria-hidden="true" />}>
-                <ELDeadlinesChart />
-              </Suspense>
-            ) : (
-              <div className="min-h-[400px]" aria-hidden="true" />
-            )}
-          </div>
+          <ELDeadlinesChart />
           <ELVerticali />
           <ELProcessFlow />
           <ELBandaFoto

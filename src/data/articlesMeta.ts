@@ -998,7 +998,28 @@ export const articlesMeta: ArticleMeta[] = [
       "pratiche condono pendenti"
     ],
     "intro": "Il tema del silenzio-assenso sulle domande di condono edilizio è tornato nel dibattito sulla manovra 2027. L’aggiornamento ANSA del 22 novembre riferisce una proposta della Lega sui tempi di risposta dei Comuni. La notizia riguarda un possibile intervento legislativo; la posizione di un immobile va invece ricostruita attraverso la disciplina applicabile e il suo fascicolo. Per chi possiede una casa con una vecchia istanza, il punto essenziale è capire quale domanda sia stata presentata, che cosa comprendesse e quali atti siano intervenuti. Il tempo trascorso è un elemento della verifica, da collocare nel procedimento corretto. Questa guida offre un metodo per preparare un confronto professionale documentato, distinguendo il quadro vigente dalle ipotesi di modifica.",
-    "updatedAt": null
+    "updatedAt": "2026-11-22"
+  },
+  {
+    "slug": "consegna-chiavi-verifica-accettazione-appalto",
+    "title": "Consegna delle chiavi dopo i lavori: quando l’opera si considera accettata?",
+    "excerpt": "Consegna delle chiavi, verifica, accettazione e saldo nell’appalto privato: che cosa distingue gli eventi e come documentarli, con un esempio.",
+    "category": "Imprese",
+    "date": "15 Dicembre 2026",
+    "readTime": "11 min",
+    "author": "Studio Legale",
+    "authorKind": "Organization",
+    "cover": "from-navy to-navy-light",
+    "coverImage": "/images/guide/consegna-chiavi-verifica-accettazione-appalto-cover.webp",
+    "coverAlt": "Chiavi, planimetria e foglio di verifica accanto alla porta di un appartamento ristrutturato",
+    "coverCaption": "Immagine illustrativa generata con IA. Non raffigura un caso reale.",
+    "intro": "Ricevere le chiavi e accettare un’opera non sono sempre lo stesso fatto. Nell’appalto privato contano l’invito alla verifica, l’esito comunicato, le condizioni della consegna e le eventuali riserve. Il verbale va letto insieme al contratto e alle comunicazioni.",
+    "keywords": [
+      "consegna chiavi accettazione lavori",
+      "verifica opera articolo 1665",
+      "verbale consegna chiavi appalto privato"
+    ],
+    "updatedAt": "2026-12-15"
   },
   {
     "slug": "foto-difetti-ristrutturazione-fascicolo",
@@ -1019,6 +1040,49 @@ export const articlesMeta: ArticleMeta[] = [
       "fascicolo fotografico ristrutturazione",
       "documentare difetti lavori in casa"
     ],
-    "updatedAt": null
+    "updatedAt": "2026-12-13"
+  },
+  {
+    "slug": "pec-appalto-edile-ricevute-allegati",
+    "title": "PEC nell’appalto edile: come collegare ricevute e allegati",
+    "excerpt": "Come ordinare una PEC di appalto: messaggio, allegati, accettazione e consegna per indirizzo. Con un esempio di revisione della planimetria.",
+    "category": "Imprese",
+    "date": "14 Dicembre 2026",
+    "readTime": "11 min",
+    "author": "Studio Legale",
+    "authorKind": "Organization",
+    "cover": "from-navy to-navy-light",
+    "coverImage": "/images/guide/pec-appalto-edile-ricevute-allegati-cover.webp",
+    "coverAlt": "Una mano separa due documenti su una scrivania accanto a un portatile e a una planimetria",
+    "coverCaption": "Immagine illustrativa generata con IA. Non raffigura un caso reale.",
+    "intro": "Per ricostruire una PEC di appalto, collega il messaggio originale e gli allegati alla ricevuta di accettazione e all’esito per ciascun destinatario. Distingui spedizione, consegna e lettura; annota separatamente versioni e documenti mancanti.",
+    "keywords": [
+      "PEC appalto edile ricevute allegati",
+      "ricevuta di consegna PEC lavori",
+      "conservare allegati PEC cantiere"
+    ],
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "slug": "verifica-lavori-in-corso-appalto-1662",
+    "title": "Verifica dei lavori in corso: quando controllare e cosa mettere a verbale",
+    "excerpt": "Come verificare i lavori prima che finiscano: contratto, sopralluogo, misure e verbale. Che cosa distingue il rilievo dal termine dell’articolo 1662.",
+    "category": "Privati",
+    "date": "16 Dicembre 2026",
+    "readTime": "11 min",
+    "author": "Studio Legale",
+    "authorKind": "Organization",
+    "cover": "from-navy to-navy-light",
+    "coverImage": "/images/guide/verifica-lavori-in-corso-appalto-1662-cover.webp",
+    "coverAlt": "Partizione ancora aperta in un appartamento in ristrutturazione e cartellina con fogli da sopralluogo",
+    "coverCaption": "Immagine illustrativa generata con IA. Non raffigura un caso reale.",
+    "intro": "Nell’appalto privato il committente può controllare l’andamento dei lavori e verificarne lo stato a proprie spese. Se emerge uno scostamento, documenta che cosa è osservabile e da quale versione del progetto ricavi il confronto. Il verbale non è il termine formale previsto dall’articolo 1662 del Codice civile.",
+    "keywords": [
+      "verifica lavori in corso appalto",
+      "articolo 1662 codice civile verifica",
+      "verbale sopralluogo appalto privato",
+      "controllo lavori prima della chiusura"
+    ],
+    "updatedAt": "2026-12-16"
   }
 ];

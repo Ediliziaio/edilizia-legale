@@ -416,9 +416,21 @@ export const articleImages: Record<string, string | null> = {
   // Copertina di «Condono edilizio e silenzio-assenso: regole vigenti e proposte per il 2027»
   "condono-edilizio-silenzio-assenso-proposte-2027-cover": "/images/guide/condono-edilizio-silenzio-assenso-proposte-2027-cover.webp",
 
+  // consegna-chiavi-verifica-accettazione-appalto
+  // Copertina di «Consegna delle chiavi dopo i lavori: quando l’opera si considera accettata?»
+  "consegna-chiavi-verifica-accettazione-appalto-cover": null,
+
   // foto-difetti-ristrutturazione-fascicolo
   // Copertina di «Foto dei difetti dopo la ristrutturazione: costruisci un fascicolo leggibile»
   "foto-difetti-ristrutturazione-fascicolo-cover": "/images/guide/foto-difetti-ristrutturazione-fascicolo-cover.webp",
+
+  // pec-appalto-edile-ricevute-allegati
+  // Copertina di «PEC nell’appalto edile: come collegare ricevute e allegati»
+  "pec-appalto-edile-ricevute-allegati-cover": null,
+
+  // verifica-lavori-in-corso-appalto-1662
+  // Copertina di «Verifica dei lavori in corso: quando controllare e cosa mettere a verbale»
+  "verifica-lavori-in-corso-appalto-1662-cover": null,
 };
 
 export const getArticleImage = (slot: string): string | null => articleImages[slot] ?? null;
@@ -581,7 +593,10 @@ export const articleImageAlt: Record<string, string> = {
   "come-dimostrare-lavori-eseguiti-2": "Committente che firma sullo smartphone un documento di variante mentre il capocantiere indica una parete in costruzione",
   "come-dimostrare-lavori-eseguiti-3": "Ufficio di un'impresa edile con un tablet aperto sulla scheda di una commessa: elenco di SAL firmati, varianti, foto del cantiere e documenti",
   "condono-edilizio-silenzio-assenso-proposte-2027-cover": "Copertina di «Condono edilizio e silenzio-assenso: regole vigenti e proposte per il 2027»",
+  "consegna-chiavi-verifica-accettazione-appalto-cover": "Copertina di «Consegna delle chiavi dopo i lavori: quando l’opera si considera accettata?»",
   "foto-difetti-ristrutturazione-fascicolo-cover": "Copertina di «Foto dei difetti dopo la ristrutturazione: costruisci un fascicolo leggibile»",
+  "pec-appalto-edile-ricevute-allegati-cover": "Copertina di «PEC nell’appalto edile: come collegare ricevute e allegati»",
+  "verifica-lavori-in-corso-appalto-1662-cover": "Copertina di «Verifica dei lavori in corso: quando controllare e cosa mettere a verbale»",
 };
 
 export const getArticleImageAlt = (slot: string): string | undefined => articleImageAlt[slot];

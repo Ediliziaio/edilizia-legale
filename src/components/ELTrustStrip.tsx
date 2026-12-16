@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { Scale, FileSearch, ShieldCheck, MapPin } from "lucide-react";
 
 const items = [
@@ -16,7 +17,7 @@ const ELTrustStrip = () => (
             <div className="w-9 h-9 rounded-lg bg-gold/15 flex items-center justify-center shrink-0">
               <Icon className="w-4.5 h-4.5 w-5 h-5 text-navy" />
             </div>
-            <span className="text-sm font-medium text-foreground/80 leading-snug">{label}</span>
+            <span className="text-sm font-medium text-foreground/80 leading-snug">{Icon === MapPin ? <Link className="underline underline-offset-4" to="/territori">{label}</Link> : label}</span>
           </div>
         ))}
       </div>

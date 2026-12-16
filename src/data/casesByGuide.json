@@ -1,0 +1,742 @@
+{
+  "subappaltatore-non-pagato": [
+    {
+      "name": "Torino",
+      "path": "/territori/piemonte/torino",
+      "title": "Subappalto e pagamenti parziali"
+    },
+    {
+      "name": "Bergamo",
+      "path": "/territori/lombardia/bergamo",
+      "title": "Subappalto e misure contestate"
+    },
+    {
+      "name": "Busto Arsizio",
+      "path": "/territori/lombardia/busto-arsizio",
+      "title": "Conversione di uno spazio produttivo"
+    },
+    {
+      "name": "Terni",
+      "path": "/territori/umbria/terni",
+      "title": "Montaggio di carpenteria in uno stabilimento"
+    }
+  ],
+  "committente-contesta-i-lavori": [
+    {
+      "name": "Novara",
+      "path": "/territori/piemonte/novara",
+      "title": "Il committente trattiene il saldo per difetti"
+    },
+    {
+      "name": "Alba",
+      "path": "/territori/piemonte/alba",
+      "title": "Pavimento di una cantina nelle Langhe"
+    },
+    {
+      "name": "Vicenza",
+      "path": "/territori/veneto/vicenza",
+      "title": "Illuminazione e vetrine di una gioielleria"
+    },
+    {
+      "name": "Bologna",
+      "path": "/territori/emilia-romagna/bologna",
+      "title": "Contestazioni tra impresa e committente"
+    },
+    {
+      "name": "Reggio Emilia",
+      "path": "/territori/emilia-romagna/reggio-emilia",
+      "title": "Pavimentazione di un caseificio"
+    },
+    {
+      "name": "Siena",
+      "path": "/territori/toscana/siena",
+      "title": "Rifacimento di una scala in pietra"
+    },
+    {
+      "name": "Ascoli Piceno",
+      "path": "/territori/marche/ascoli-piceno",
+      "title": "Ripristino di una facciata in travertino"
+    },
+    {
+      "name": "Chieti",
+      "path": "/territori/abruzzo/chieti",
+      "title": "Pavimento tecnico negli uffici di Chieti Scalo"
+    },
+    {
+      "name": "Taranto",
+      "path": "/territori/puglia/taranto",
+      "title": "Corrosione della carpenteria su un capannone"
+    },
+    {
+      "name": "Trani",
+      "path": "/territori/puglia/trani",
+      "title": "Pavimentazione in pietra sul porto"
+    },
+    {
+      "name": "Oristano",
+      "path": "/territori/sardegna/oristano",
+      "title": "Sistemazione degli accessi a un fondo agricolo"
+    },
+    {
+      "name": "Tempio Pausania",
+      "path": "/territori/sardegna/tempio-pausania",
+      "title": "Rivestimento in granito della Gallura"
+    }
+  ],
+  "sospensione-illegittima-lavori": [
+    {
+      "name": "Cuneo",
+      "path": "/territori/piemonte/cuneo",
+      "title": "Lavorazioni sospese e costi delle squadre"
+    },
+    {
+      "name": "Casale Monferrato",
+      "path": "/territori/piemonte/casale-monferrato",
+      "title": "Ponteggio condiviso tra due imprese"
+    },
+    {
+      "name": "Prato",
+      "path": "/territori/toscana/prato",
+      "title": "Fermata dei telai per lavori all’impianto elettrico"
+    },
+    {
+      "name": "Cosenza",
+      "path": "/territori/calabria/cosenza",
+      "title": "Accessi e demolizioni nel centro storico"
+    },
+    {
+      "name": "Iglesias",
+      "path": "/territori/sardegna/iglesias",
+      "title": "Recupero di un edificio minerario"
+    }
+  ],
+  "varianti-in-corso-opera": [
+    {
+      "name": "Asti",
+      "path": "/territori/piemonte/asti",
+      "title": "Preventivo del tetto e opere impreviste"
+    },
+    {
+      "name": "Chieri",
+      "path": "/territori/piemonte/chieri",
+      "title": "Recupero di una cascina e travi sostituite"
+    },
+    {
+      "name": "Sondrio",
+      "path": "/territori/lombardia/sondrio",
+      "title": "Consolidamento di un muro di terrazzamento"
+    },
+    {
+      "name": "Imperia",
+      "path": "/territori/liguria/imperia",
+      "title": "Recupero dei muri a secco di un oliveto"
+    },
+    {
+      "name": "Trento",
+      "path": "/territori/trentino-alto-adige/trento",
+      "title": "Extra richiesti per materiali diversi"
+    },
+    {
+      "name": "Treviso",
+      "path": "/territori/veneto/treviso",
+      "title": "Restauro di un portico e spese aggiuntive"
+    },
+    {
+      "name": "Pistoia",
+      "path": "/territori/toscana/pistoia",
+      "title": "Rifacimento dell’irrigazione in un vivaio"
+    },
+    {
+      "name": "Fermo",
+      "path": "/territori/marche/fermo",
+      "title": "Riconversione di un calzaturificio"
+    },
+    {
+      "name": "Isernia",
+      "path": "/territori/molise/isernia",
+      "title": "Consolidamento di una scala in pietra"
+    },
+    {
+      "name": "Matera",
+      "path": "/territori/basilicata/matera",
+      "title": "Recupero di un ambiente scavato nel tufo"
+    },
+    {
+      "name": "Caltanissetta",
+      "path": "/territori/sicilia/caltanissetta",
+      "title": "Recupero di una cisterna sotto il cortile"
+    },
+    {
+      "name": "Sanluri",
+      "path": "/territori/sardegna/sanluri",
+      "title": "Ristrutturazione di una casa in terra cruda"
+    }
+  ],
+  "impresa-sparita-cantiere-abbandonato": [
+    {
+      "name": "Alessandria",
+      "path": "/territori/piemonte/alessandria",
+      "title": "Forniture già pagate e cantiere abbandonato"
+    },
+    {
+      "name": "Napoli",
+      "path": "/territori/campania/napoli",
+      "title": "Acconti per una ristrutturazione interrotta"
+    },
+    {
+      "name": "Grosseto",
+      "path": "/territori/toscana/grosseto",
+      "title": "Lavori a lotti in un agriturismo della Maremma"
+    },
+    {
+      "name": "Siracusa",
+      "path": "/territori/sicilia/siracusa",
+      "title": "Ristrutturazione di una casa vacanze a Ortigia"
+    }
+  ],
+  "parquet-posato-male": [
+    {
+      "name": "Biella",
+      "path": "/territori/piemonte/biella",
+      "title": "Pavimento di un laboratorio tessile"
+    },
+    {
+      "name": "Parma",
+      "path": "/territori/emilia-romagna/parma",
+      "title": "Pavimentazione e lavori di ripristino"
+    },
+    {
+      "name": "Palermo",
+      "path": "/territori/sicilia/palermo",
+      "title": "Pavimentazione difettosa dopo il trasloco"
+    }
+  ],
+  "come-dimostrare-lavori-eseguiti": [
+    {
+      "name": "Vercelli",
+      "path": "/territori/piemonte/vercelli",
+      "title": "Piazzale agricolo e ristagni"
+    },
+    {
+      "name": "Perugia",
+      "path": "/territori/umbria/perugia",
+      "title": "Pagamenti senza fattura di saldo"
+    },
+    {
+      "name": "Teramo",
+      "path": "/territori/abruzzo/teramo",
+      "title": "Rifacimento della stalla e opere residue"
+    },
+    {
+      "name": "Enna",
+      "path": "/territori/sicilia/enna",
+      "title": "Facciata di un edificio tra due quote stradali"
+    },
+    {
+      "name": "Sassari",
+      "path": "/territori/sardegna/sassari",
+      "title": "Contabilità dei lavori seguiti da fuori sede"
+    }
+  ],
+  "terrazzo-infiltrazioni": [
+    {
+      "name": "Verbania",
+      "path": "/territori/piemonte/verbania",
+      "title": "Terrazza sul lago e locali sottostanti"
+    },
+    {
+      "name": "Salerno",
+      "path": "/territori/campania/salerno",
+      "title": "Infiltrazioni dopo il rifacimento dei balconi"
+    },
+    {
+      "name": "Castellammare di Stabia",
+      "path": "/territori/campania/castellammare-di-stabia",
+      "title": "Rifacimento di un terrazzo panoramico"
+    },
+    {
+      "name": "Reggio Calabria",
+      "path": "/territori/calabria/reggio-calabria",
+      "title": "Difetti del lastrico e scarichi"
+    }
+  ],
+  "foto-difetti-ristrutturazione-fascicolo": [
+    {
+      "name": "Moncalieri",
+      "path": "/territori/piemonte/moncalieri",
+      "title": "Garage interrato e infiltrazioni dalla rampa"
+    },
+    {
+      "name": "Rovigo",
+      "path": "/territori/veneto/rovigo",
+      "title": "Drenaggio di un magazzino nel Polesine"
+    },
+    {
+      "name": "Trieste",
+      "path": "/territori/friuli-venezia-giulia/trieste",
+      "title": "Crepe dopo un intervento sulla facciata"
+    },
+    {
+      "name": "Ferrara",
+      "path": "/territori/emilia-romagna/ferrara",
+      "title": "Umidità in una casa con corte interna"
+    },
+    {
+      "name": "Lecce",
+      "path": "/territori/puglia/lecce",
+      "title": "Umidità e prove fotografiche dei difetti"
+    },
+    {
+      "name": "Trapani",
+      "path": "/territori/sicilia/trapani",
+      "title": "Risanamento di un magazzino vicino alle saline"
+    }
+  ],
+  "infissi-montati-male": [
+    {
+      "name": "Rivoli",
+      "path": "/territori/piemonte/rivoli",
+      "title": "Serramenti di una casa in collina"
+    },
+    {
+      "name": "Como",
+      "path": "/territori/lombardia/como",
+      "title": "Infissi su misura e spifferi"
+    },
+    {
+      "name": "Nuoro",
+      "path": "/territori/sardegna/nuoro",
+      "title": "Sostituzione degli infissi a Santu Predu"
+    }
+  ],
+  "vizi-appalto-condominiale": [
+    {
+      "name": "Collegno",
+      "path": "/territori/piemonte/collegno",
+      "title": "Riqualificazione di un complesso con più scale"
+    },
+    {
+      "name": "Torre del Greco",
+      "path": "/territori/campania/torre-del-greco",
+      "title": "Parapetti sul fronte mare"
+    },
+    {
+      "name": "Livorno",
+      "path": "/territori/toscana/livorno",
+      "title": "Risanamento di una facciata vicino al mare"
+    },
+    {
+      "name": "Massa",
+      "path": "/territori/toscana/massa",
+      "title": "Facciata di un condominio a Marina di Massa"
+    },
+    {
+      "name": "Roma",
+      "path": "/territori/lazio/roma",
+      "title": "Impresa e lavori sulle parti comuni"
+    },
+    {
+      "name": "Pescara",
+      "path": "/territori/abruzzo/pescara",
+      "title": "Condominio e contestazioni sul rifacimento esterno"
+    }
+  ],
+  "ritardo-consegna-lavori": [
+    {
+      "name": "Nichelino",
+      "path": "/territori/piemonte/nichelino",
+      "title": "Ristrutturazione di un negozio in locazione"
+    },
+    {
+      "name": "Milano",
+      "path": "/territori/lombardia/milano",
+      "title": "Ritardo nella riapertura di un negozio"
+    },
+    {
+      "name": "Monza",
+      "path": "/territori/lombardia/monza",
+      "title": "Ritardo nella consegna di casa"
+    },
+    {
+      "name": "Pavia",
+      "path": "/territori/lombardia/pavia",
+      "title": "Ristrutturazione per affitto a studenti"
+    },
+    {
+      "name": "La Spezia",
+      "path": "/territori/liguria/la-spezia",
+      "title": "Ritardi nella ristrutturazione di un ufficio portuale"
+    },
+    {
+      "name": "Rimini",
+      "path": "/territori/emilia-romagna/rimini",
+      "title": "Riapertura di una struttura ricettiva"
+    },
+    {
+      "name": "Ravenna",
+      "path": "/territori/emilia-romagna/ravenna",
+      "title": "Rifacimento di uno stabilimento balneare"
+    },
+    {
+      "name": "Pesaro",
+      "path": "/territori/marche/pesaro",
+      "title": "Arredi su misura nella ristrutturazione di un hotel"
+    },
+    {
+      "name": "Urbino",
+      "path": "/territori/marche/urbino",
+      "title": "Adeguamento di un appartamento universitario"
+    },
+    {
+      "name": "Foggia",
+      "path": "/territori/puglia/foggia",
+      "title": "Silos e piazzale per la raccolta del grano"
+    },
+    {
+      "name": "Tortolì",
+      "path": "/territori/sardegna/tortoli",
+      "title": "Ampliamento di una struttura ad Arbatax"
+    }
+  ],
+  "tetto-rifatto-infiltrazioni": [
+    {
+      "name": "Settimo Torinese",
+      "path": "/territori/piemonte/settimo-torinese",
+      "title": "Lucernari e copertura industriale"
+    },
+    {
+      "name": "Genova",
+      "path": "/territori/liguria/genova",
+      "title": "Infiltrazioni da una copertura condominiale"
+    },
+    {
+      "name": "Belluno",
+      "path": "/territori/veneto/belluno",
+      "title": "Tetto in montagna e fermaneve"
+    },
+    {
+      "name": "Latina",
+      "path": "/territori/lazio/latina",
+      "title": "Copertura di un deposito nell’Agro Pontino"
+    },
+    {
+      "name": "Viterbo",
+      "path": "/territori/lazio/viterbo",
+      "title": "Recupero di una copertura nel quartiere San Pellegrino"
+    },
+    {
+      "name": "Carbonia",
+      "path": "/territori/sardegna/carbonia",
+      "title": "Copertura di un gruppo di case a schiera"
+    }
+  ],
+  "pompa-di-calore-non-scalda": [
+    {
+      "name": "Pinerolo",
+      "path": "/territori/piemonte/pinerolo",
+      "title": "Impianto di riscaldamento su due piani"
+    },
+    {
+      "name": "Aosta",
+      "path": "/territori/valle-daosta/aosta",
+      "title": "Caldaia sostituita con una pompa di calore"
+    },
+    {
+      "name": "Udine",
+      "path": "/territori/friuli-venezia-giulia/udine",
+      "title": "Interventi sull’impianto di riscaldamento"
+    },
+    {
+      "name": "Rieti",
+      "path": "/territori/lazio/rieti",
+      "title": "Riscaldamento di una casa al Terminillo"
+    }
+  ],
+  "preventivo-sforato": [
+    {
+      "name": "Ivrea",
+      "path": "/territori/piemonte/ivrea",
+      "title": "Recupero di un ex laboratorio a uso ufficio"
+    },
+    {
+      "name": "Lecco",
+      "path": "/territori/lombardia/lecco",
+      "title": "Accesso al cantiere su un pendio"
+    },
+    {
+      "name": "Venezia",
+      "path": "/territori/veneto/venezia",
+      "title": "Trasporto dei materiali e costi aggiuntivi"
+    },
+    {
+      "name": "Verona",
+      "path": "/territori/veneto/verona",
+      "title": "Extra per demolizioni e smaltimenti"
+    },
+    {
+      "name": "Forlì",
+      "path": "/territori/emilia-romagna/forli",
+      "title": "Ripristino di un piano terra dopo un allagamento"
+    },
+    {
+      "name": "Lucca",
+      "path": "/territori/toscana/lucca",
+      "title": "Trasporto dei materiali dentro le mura"
+    },
+    {
+      "name": "Carrara",
+      "path": "/territori/toscana/carrara",
+      "title": "Lastre di marmo e sfridi di taglio"
+    },
+    {
+      "name": "Campobasso",
+      "path": "/territori/molise/campobasso",
+      "title": "Fattura superiore al preventivo"
+    },
+    {
+      "name": "Ragusa",
+      "path": "/territori/sicilia/ragusa",
+      "title": "Recupero di una casa a Ibla"
+    },
+    {
+      "name": "Lanusei",
+      "path": "/territori/sardegna/lanusei",
+      "title": "Scavi su un terreno in pendenza in Ogliastra"
+    }
+  ],
+  "acquisto-immobile-da-costruire": [
+    {
+      "name": "Caserta",
+      "path": "/territori/campania/caserta",
+      "title": "Appartamento consegnato con finiture diverse"
+    }
+  ],
+  "cappotto-termico-difettoso": [
+    {
+      "name": "Avellino",
+      "path": "/territori/campania/avellino",
+      "title": "Isolamento del sottotetto in Irpinia"
+    },
+    {
+      "name": "Varese",
+      "path": "/territori/lombardia/varese",
+      "title": "Cappotto e ponti termici segnalati"
+    },
+    {
+      "name": "Potenza",
+      "path": "/territori/basilicata/potenza",
+      "title": "Isolamento termico e finiture incomplete"
+    }
+  ],
+  "lavori-senza-contratto-scritto": [
+    {
+      "name": "Benevento",
+      "path": "/territori/campania/benevento",
+      "title": "Ampliamento di un fabbricato rurale"
+    },
+    {
+      "name": "Modena",
+      "path": "/territori/emilia-romagna/modena",
+      "title": "Saldo di opere eseguite senza ordine firmato"
+    },
+    {
+      "name": "Arezzo",
+      "path": "/territori/toscana/arezzo",
+      "title": "Impianto di aspirazione in un laboratorio orafo"
+    }
+  ],
+  "piscina-difetti-costruttore": [
+    {
+      "name": "Giugliano in Campania",
+      "path": "/territori/campania/giugliano-in-campania",
+      "title": "Piscina privata e perdita di livello"
+    }
+  ],
+  "accertamento-tecnico-preventivo": [
+    {
+      "name": "Pozzuoli",
+      "path": "/territori/campania/pozzuoli",
+      "title": "Lesioni già presenti e nuovi lavori"
+    },
+    {
+      "name": "Macerata",
+      "path": "/territori/marche/macerata",
+      "title": "Isolamento acustico di una sala prove"
+    }
+  ],
+  "consegna-chiavi-verifica-accettazione-appalto": [
+    {
+      "name": "Aversa",
+      "path": "/territori/campania/aversa",
+      "title": "Consegna di un appartamento con box separato"
+    },
+    {
+      "name": "Pisa",
+      "path": "/territori/toscana/pisa",
+      "title": "Difetti emersi durante il sopralluogo finale"
+    },
+    {
+      "name": "Agrigento",
+      "path": "/territori/sicilia/agrigento",
+      "title": "Consegna di alloggi turistici a San Leone"
+    },
+    {
+      "name": "Cagliari",
+      "path": "/territori/sardegna/cagliari",
+      "title": "Saldo richiesto prima del sopralluogo"
+    },
+    {
+      "name": "Olbia",
+      "path": "/territori/sardegna/olbia",
+      "title": "Manutenzione di una seconda casa prima dell’estate"
+    }
+  ],
+  "contenzioso-fotovoltaico": [
+    {
+      "name": "Brescia",
+      "path": "/territori/lombardia/brescia",
+      "title": "Impianto sul capannone e mancato avvio"
+    },
+    {
+      "name": "Brindisi",
+      "path": "/territori/puglia/brindisi",
+      "title": "Impianto fotovoltaico e ampliamento del magazzino"
+    }
+  ],
+  "contenzioso-serramenti": [
+    {
+      "name": "Mantova",
+      "path": "/territori/lombardia/mantova",
+      "title": "Sostituzione degli scuri in centro storico"
+    },
+    {
+      "name": "Savona",
+      "path": "/territori/liguria/savona",
+      "title": "Infiltrazioni nella veranda sul lungomare"
+    },
+    {
+      "name": "Gorizia",
+      "path": "/territori/friuli-venezia-giulia/gorizia",
+      "title": "Fornitura transfrontaliera di infissi"
+    },
+    {
+      "name": "Firenze",
+      "path": "/territori/toscana/firenze",
+      "title": "Serramenti su misura in un edificio esistente"
+    },
+    {
+      "name": "Barletta",
+      "path": "/territori/puglia/barletta",
+      "title": "Rifacimento delle vetrine di un outlet"
+    },
+    {
+      "name": "Messina",
+      "path": "/territori/sicilia/messina",
+      "title": "Consegne di infissi attraverso lo Stretto"
+    }
+  ],
+  "contratto-appalto-impresa": [
+    {
+      "name": "Cremona",
+      "path": "/territori/lombardia/cremona",
+      "title": "Isolamento acustico di un laboratorio musicale"
+    },
+    {
+      "name": "Bolzano",
+      "path": "/territori/trentino-alto-adige/bolzano",
+      "title": "Documenti di appalto in più lingue"
+    },
+    {
+      "name": "Pordenone",
+      "path": "/territori/friuli-venezia-giulia/pordenone",
+      "title": "Linea di aspirazione in una falegnameria"
+    },
+    {
+      "name": "Cesena",
+      "path": "/territori/emilia-romagna/cesena",
+      "title": "Coibentazione delle celle per la frutta"
+    },
+    {
+      "name": "Andria",
+      "path": "/territori/puglia/andria",
+      "title": "Adeguamento di un frantoio prima della molitura"
+    },
+    {
+      "name": "Villacidro",
+      "path": "/territori/sardegna/villacidro",
+      "title": "Impianto di irrigazione in un agrumeto"
+    }
+  ],
+  "fotovoltaico-non-produce": [
+    {
+      "name": "Lodi",
+      "path": "/territori/lombardia/lodi",
+      "title": "Impianto solare di un’azienda agricola"
+    },
+    {
+      "name": "Bari",
+      "path": "/territori/puglia/bari",
+      "title": "Fotovoltaico consegnato ma inattivo"
+    },
+    {
+      "name": "Crotone",
+      "path": "/territori/calabria/crotone",
+      "title": "Fotovoltaico sul tetto di un deposito costiero"
+    }
+  ],
+  "sal-non-pagato": [
+    {
+      "name": "Sesto San Giovanni",
+      "path": "/territori/lombardia/sesto-san-giovanni",
+      "title": "Cantiere in una torre residenziale"
+    },
+    {
+      "name": "Piacenza",
+      "path": "/territori/emilia-romagna/piacenza",
+      "title": "Baie di carico in un polo logistico"
+    },
+    {
+      "name": "L’Aquila",
+      "path": "/territori/abruzzo/laquila",
+      "title": "Stati di avanzamento da riconciliare"
+    },
+    {
+      "name": "Vibo Valentia",
+      "path": "/territori/calabria/vibo-valentia",
+      "title": "Rifacimento degli ormeggi a Vibo Marina"
+    }
+  ],
+  "ritenuta-a-garanzia": [
+    {
+      "name": "Padova",
+      "path": "/territori/veneto/padova",
+      "title": "Stato di avanzamento e trattenute"
+    }
+  ],
+  "danni-cantiere-vicino": [
+    {
+      "name": "Ancona",
+      "path": "/territori/marche/ancona",
+      "title": "Danni durante la ristrutturazione del vicino"
+    },
+    {
+      "name": "Catania",
+      "path": "/territori/sicilia/catania",
+      "title": "Cantieri confinanti e lesioni sui muri"
+    }
+  ],
+  "difetti-costruttivi-casa-nuova": [
+    {
+      "name": "Frosinone",
+      "path": "/territori/lazio/frosinone",
+      "title": "Accesso a un garage su strada in pendenza"
+    }
+  ],
+  "polizza-decennale-postuma": [
+    {
+      "name": "Catanzaro",
+      "path": "/territori/calabria/catanzaro",
+      "title": "Consegna di un immobile nuovo"
+    }
+  ]
+}

@@ -1,60 +1,108 @@
-import Reveal from "@/components/Reveal";
+import { useState } from "react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
+import Reveal from "./Reveal";
 
 const steps = [
   {
-    n: "01",
-    title: "Raccolta del fascicolo",
-    desc: "Contratto, preventivi, SAL, foto, messaggi, perizie: raccogliamo tutto quello che esiste. Nel contenzioso edilizio i documenti valgono più degli argomenti.",
+    title: "Il fascicolo",
+    desc: "Mettiamo in ordine contratto, preventivi, stati di avanzamento, fotografie e messaggi. Ricostruiamo quando sono iniziati i lavori e dove è nato il disaccordo.",
+    photo: "/images/guide/foto-difetti-ristrutturazione-fascicolo-cover.webp",
   },
   {
-    n: "02",
-    title: "Analisi e verifica dei termini",
-    desc: "Entro 48 ore lavorative ti diciamo in che termine sei, quali strumenti sono praticabili e quali sono già preclusi. Compresa la verifica dei conflitti di interesse.",
+    title: "Le date e i documenti",
+    desc: "Confrontiamo consegna, contestazioni e risposte. Verifichiamo le scadenze del caso e gli eventuali conflitti di interesse.",
+    photo: "/images/sito/home-metodo.webp",
   },
   {
-    n: "03",
-    title: "Strategia con i costi chiari",
-    desc: "Ti proponiamo il percorso — stragiudiziale, ATP, monitorio o giudizio — con un preventivo scritto prima dell'incarico. Anche quando il consiglio è non fare causa.",
+    title: "La scelta e i costi",
+    desc: "Confrontiamo le strade possibili e ti presentiamo un preventivo scritto prima dell’incarico. Valutiamo anche quando conviene evitare una causa.",
+    photo: "/images/guide/contratto-appalto-impresa-cover.webp",
   },
   {
-    n: "04",
-    title: "Esecuzione e aggiornamenti",
-    desc: "Gestiamo diffide, perizie e giudizio, con aggiornamenti a ogni passaggio rilevante. Il fascicolo resta tuo, ordinato e consultabile.",
+    title: "Gli aggiornamenti",
+    desc: "Seguiamo le comunicazioni, gli eventuali sopralluoghi e il procedimento concordato. A ogni passaggio ti spieghiamo cosa è cambiato e quali decisioni restano da prendere.",
+    photo: "/images/sito/contatti-studio.webp",
   },
 ];
 
-const ELProcessFlow = () => (
-  <section className="py-16 lg:py-24 bg-muted/40">
-    <div className="container mx-auto px-4">
-      <Reveal>
-        <div className="max-w-3xl mb-12">
-          <p className="text-gold-dark uppercase tracking-widest text-sm font-semibold mb-3">Come lavoriamo</p>
-          <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-navy mb-5 leading-tight">
-            Prima i documenti, poi la strategia. Sempre in quest'ordine.
+export default function ELProcessFlow() {
+  const [index, setIndex] = useState(0);
+  const step = steps[index];
+  const [lastPhoto, setLastPhoto] = useState(steps[0].photo);
+  return (
+    <section className="process-story bg-[#102339] py-12 md:py-20 text-white" aria-label="Come lavoriamo">
+      <div className="mx-auto max-w-6xl px-5">
+        <Reveal>
+          <p className="text-xs font-bold tracking-[.18em] uppercase text-gold">Il metodo dello studio</p>
+          <h2 className="text-3xl md:text-5xl font-bold tracking-tight mt-4 mb-8">
+            Dalle carte di cantiere alle decisioni.
           </h2>
-          <p className="text-foreground/70 text-lg leading-relaxed">
-            Descriviamo il metodo, non promettiamo risultati: l'esito di un contenzioso dipende dai documenti e
-            dalle circostanze del caso concreto. Quello che possiamo garantire è il processo con cui lo affrontiamo.
-          </p>
-        </div>
-      </Reveal>
-
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-        {steps.map((s, i) => (
-          <Reveal key={s.n} delay={i * 120}>
-            <div className="bg-white rounded-2xl p-7 border border-border shadow-card h-full relative overflow-hidden">
-              <span className="absolute -top-3 -right-2 text-7xl font-extrabold text-navy/5 select-none">{s.n}</span>
-              <span className="inline-block text-xs font-bold text-gold-dark bg-gold/10 rounded-full px-3 py-1 mb-4">
-                Fase {s.n}
+        </Reveal>
+        <div className="grid gap-6 lg:grid-cols-[1.05fr_1fr] lg:gap-14 items-center">
+          <div className="step-photo relative overflow-hidden rounded-xl bg-navy aspect-[2/1] lg:aspect-[5/4]">
+            {/* Keep the last frame visible until the incoming photo has decoded. */}
+            {lastPhoto && lastPhoto !== step.photo && (
+              <img src={lastPhoto} alt="" className="absolute inset-0 size-full object-cover" />
+            )}
+            <img
+              key={step.photo}
+              onAnimationEnd={() => setLastPhoto(step.photo)}
+              src={step.photo}
+              alt=""
+              loading="lazy"
+              decoding="async"
+              className="relative size-full object-cover"
+              onLoad={(event) => event.currentTarget.classList.add("scene-change")}
+            />
+            <div className="absolute inset-x-0 bottom-0 flex items-center justify-between bg-gradient-to-t from-black/80 to-transparent p-4 md:p-6 pt-10">
+              <span className="text-sm tracking-widest tabular-nums" aria-hidden>
+                0{index + 1} / 04
               </span>
-              <h3 className="text-lg font-bold text-navy mb-2">{s.title}</h3>
-              <p className="text-sm text-foreground/70 leading-relaxed">{s.desc}</p>
+              <div className="flex gap-2">
+                {[-1, 1].map((delta) => (
+                  <button
+                    key={delta}
+                    type="button"
+                    className="grid place-items-center size-11 bg-white text-navy rounded-full hover:bg-gold focus-visible:ring-4 ring-gold"
+                    aria-label={delta < 0 ? "Fase precedente" : "Fase successiva"}
+                    onClick={() => setIndex((i) => (i + delta + steps.length) % steps.length)}
+                  >
+                    {delta < 0 ? <ChevronLeft /> : <ChevronRight />}
+                  </button>
+                ))}
+              </div>
             </div>
-          </Reveal>
-        ))}
+            <div aria-hidden className="absolute bottom-0 inset-x-0 h-1 bg-white/25">
+              <div
+                className="h-full origin-left bg-gold motion-safe:transition-transform duration-500"
+                style={{ transform: `scaleX(${(index + 1) / steps.length})` }}
+              />
+            </div>
+          </div>
+          <div>
+            {steps.map((s, i) => (
+              <div key={s.title} className="border-t border-white/20 last:border-b">
+                <h3>
+                  <button
+                    type="button"
+                    aria-pressed={i === index}
+                    onClick={() => setIndex(i)}
+                    className="flex w-full items-center gap-4 py-4 text-left text-lg md:text-xl font-bold hover:text-gold aria-pressed:text-gold"
+                  >
+                    <span className="text-sm tabular-nums font-normal">0{i + 1}</span> {s.title}
+                  </button>
+                </h3>
+                <p hidden={i !== index} className="step-body pl-8 pb-5 text-white/85 leading-relaxed">
+                  {s.desc}
+                </p>
+              </div>
+            ))}
+            <span className="sr-only" aria-live="polite">
+              {step.title}. {step.desc}
+            </span>
+          </div>
+        </div>
       </div>
-    </div>
-  </section>
-);
-
-export default ELProcessFlow;
+    </section>
+  );
+}

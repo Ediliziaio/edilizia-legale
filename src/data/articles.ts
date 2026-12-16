@@ -88,28 +88,8 @@ import { articlesMeta } from "./articlesMeta";
 import { readingPaths } from "./readingPaths";
 export { articlesMeta };
 
-// Lazy per-article loaders: each ./articles/<slug>.ts becomes its own chunk,
-// loaded only when that article page is opened. Importing only the `article`
-// export (never eagerly) keeps content out of the main bundle.
-const articleLoaders = import.meta.glob("./articles/*.ts", {
-  import: "article",
-}) as Record<string, () => Promise<Article>>;
-
-const loaderBySlug: Record<string, () => Promise<Article>> = {};
-for (const [path, loader] of Object.entries(articleLoaders)) {
-  const slug = path.slice("./articles/".length, -".ts".length);
-  loaderBySlug[slug] = loader;
-}
-
 export const getArticleMeta = (slug: string): ArticleMeta | undefined =>
   articlesMeta.find((a) => a.slug === slug);
-
-/** Load a full article (with content) on demand. Resolves undefined if the slug is unknown. */
-export const getArticle = async (slug: string): Promise<Article | undefined> => {
-  const loader = loaderBySlug[slug];
-  if (!loader) return undefined;
-  return loader();
-};
 
 /**
  * Guide correlate per affinita' reale, non per ordine di file.

@@ -76,6 +76,7 @@ const ELFooter = () => {
                   <a href={`mailto:${PEC}`} className="hover:text-gold">{PEC}</a>
                 </div>
               </li>
+              <li><Link to="/territori" className="text-white/90 hover:text-gold">Assistenza in tutta Italia</Link></li>
               <li><Link to="/studio" className="text-white/70 hover:text-gold">Lo studio</Link></li>
               <li><Link to="/studio/conflitti-di-interesse" className="text-white/70 hover:text-gold">Conflitti di interesse</Link></li>
               <li><Link to="/domande-frequenti" className="text-white/70 hover:text-gold">Domande frequenti</Link></li>

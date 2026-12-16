@@ -1,3 +1,4 @@
+import { findGuides } from "@/lib/findGuides";
 import { useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import SEO from "@/components/SEO";
@@ -8,7 +9,7 @@ import ELContactModal from "@/components/ELContactModal";
 import ELStickyCTA from "@/components/ELStickyCTA";
 import ELFinalCTA from "@/components/ELFinalCTA";
 import Reveal from "@/components/Reveal";
-import { BookOpen, ArrowRight, Clock, Search, X, Star, HelpCircle } from "lucide-react";
+import { ArrowRight, Clock, Search, X, Star, HelpCircle } from "lucide-react";
 import { articlesMeta, isPillar, type ArticleMeta, type Category, aggiornamentoConPreposizione } from "@/data/articles";
 import { SITE_URL } from "@/data/site";
 import ELImageSlot from "@/components/ELImageSlot";
@@ -31,18 +32,6 @@ const CAT_STYLE: Record<Category, { bar: string; badge: string }> = {
   Privati: { bar: "from-gold-dark to-gold", badge: "bg-gold/20 text-gold-dark" },
   Verticali: { bar: "from-trust-dark to-trust", badge: "bg-trust/10 text-trust-dark" },
   Tributario: { bar: "from-navy via-trust-dark to-trust", badge: "bg-trust/10 text-navy" },
-};
-
-/** minuscole + accenti rimossi: "perizià" e "perizia" devono trovarsi a vicenda. */
-const norm = (s: string) =>
-  s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
-
-const matches = (a: ArticleMeta, q: string) => {
-  const hay = norm(`${a.title} ${a.excerpt} ${a.intro} ${(a.keywords ?? []).join(" ")}`);
-  return norm(q)
-    .split(/\s+/)
-    .filter(Boolean)
-    .every((term) => hay.includes(term));
 };
 
 const GuideCard = ({ a, featured = false }: { a: ArticleMeta; featured?: boolean }) => {
@@ -110,23 +99,11 @@ const Guide = () => {
     setParams(next, { replace: true });
   };
 
-  const counts = useMemo(() => {
-    const map: Record<string, number> = { Tutte: articlesMeta.length };
-    for (const a of articlesMeta) map[a.category] = (map[a.category] ?? 0) + 1;
-    return map;
-  }, []);
+  const matches = useMemo(() => findGuides(articlesMeta, query), [query]);
+  const counts: Record<string, number> = { Tutte: matches.length };
+  for (const a of matches) counts[a.category] = (counts[a.category] ?? 0) + 1;
+  const results = filter === "Tutte" ? matches : matches.filter(a => a.category === filter);
 
-  const byCategory = useMemo(
-    () => (filter === "Tutte" ? articlesMeta : articlesMeta.filter((a) => a.category === filter)),
-    [filter],
-  );
-
-  const results = useMemo(
-    () => (query.trim() ? byCategory.filter((a) => matches(a, query)) : byCategory),
-    [byCategory, query],
-  );
-
-  // I pilastri si mostrano in evidenza solo nella vista completa e senza ricerca attiva.
   const searching = query.trim().length > 0;
   const showPillars = filter === "Tutte" && !searching;
   const pillars = useMemo(() => articlesMeta.filter((a) => isPillar(a.slug)), []);
@@ -180,23 +157,17 @@ const Guide = () => {
           {/* Hero */}
           <section className="relative bg-navy text-white overflow-hidden border-b border-white/10">
             <ELHeroBackdrop />
-            <div className="container mx-auto px-4 py-12 lg:py-16 relative">
+            <div className="container mx-auto px-4 py-7 lg:py-12 relative">
               <div className="grid lg:grid-cols-[1.25fr_1fr] gap-10 items-center">
                 <div className="max-w-3xl">
-                  <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-white/10 backdrop-blur rounded-full text-xs font-semibold mb-6 uppercase tracking-wider border border-white/15">
-                    <BookOpen className="w-4 h-4 text-gold" />
-                    Guide
-                  </div>
-                  <h1 className="text-4xl md:text-5xl font-bold tracking-tight mb-5 leading-[1.1]">
+                  <h1 className="text-3xl md:text-5xl font-bold tracking-tight mb-4 leading-[1.1]">
                     Le guide di <span className="text-gold">diritto dell'edilizia</span>
                   </h1>
-                  <p className="text-lg text-white/80 leading-relaxed mb-6">
-                    Ogni guida risponde a una domanda precisa: quali termini corrono, quali strade esistono, quali
-                    errori chiudono la partita. Con i riferimenti normativi e un esempio concreto, sempre.
+                  <p className="text-base md:text-lg text-white/85 leading-relaxed mb-4">
+                    Cerca per problema, dal saldo dei lavori alle infiltrazioni, o scegli una categoria.
                   </p>
                   <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/60">
                     <span><strong className="text-gold">{articlesMeta.length}</strong> guide pubblicate</span>
-                    <span><strong className="text-gold">{pillars.length}</strong> guide pilastro</span>
                     <span>Aggiornate <strong className="text-white/80">{aggiornamentoConPreposizione()}</strong></span>
                   </div>
                 </div>
@@ -219,13 +190,13 @@ const Guide = () => {
                     value={query}
                     onChange={(e) => setQuery(e.target.value)}
                     placeholder="Cerca: SAL, infiltrazioni, DURC…"
-                    className="w-full h-11 pl-10 pr-9 rounded-full border border-border bg-muted/40 text-sm text-foreground placeholder:text-foreground/40 focus:outline-none focus:ring-2 focus:ring-gold/60 focus:border-gold focus:bg-white transition-colors"
+                    className="w-full h-11 [&::-webkit-search-cancel-button]:hidden pl-10 pr-12 rounded-full border border-border bg-muted/40 text-base text-foreground placeholder:text-foreground/40 focus:outline-none focus:ring-2 focus:ring-gold/60 focus:border-gold focus:bg-white transition-colors"
                   />
                   {query && (
                     <button
                       onClick={() => setQuery("")}
                       aria-label="Cancella la ricerca"
-                      className="absolute right-3 top-1/2 -translate-y-1/2 text-foreground/40 hover:text-navy"
+                      className="absolute right-0 size-11 grid place-items-center top-1/2 -translate-y-1/2 text-foreground/70 hover:text-navy"
                     >
                       <X className="w-4 h-4" />
                     </button>

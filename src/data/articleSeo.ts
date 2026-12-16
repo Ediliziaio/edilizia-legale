@@ -210,9 +210,21 @@ export const ARTICLE_SEO: Record<string, ArticleSeo> = {
     "seoTitle": "Condono e silenzio-assenso: regole e proposte 2027",
     "metaDescription": "Condono edilizio e silenzio-assenso: come distinguere le proposte per il 2027 dalle regole vigenti e quali documenti esaminare nella pratica."
   },
+  "consegna-chiavi-verifica-accettazione-appalto": {
+    "seoTitle": "Consegna chiavi dopo i lavori: verifica e accettazione",
+    "metaDescription": "Consegna delle chiavi, verifica, accettazione e saldo nell’appalto privato: che cosa distingue gli eventi e come documentarli, con un esempio."
+  },
   "foto-difetti-ristrutturazione-fascicolo": {
     "seoTitle": "Foto dei difetti dopo la ristrutturazione: fascicolo",
     "metaDescription": "Come organizzare le foto dei difetti dopo una ristrutturazione: tre inquadrature, date distinte, originali e copie, con un fascicolo di esempio."
+  },
+  "pec-appalto-edile-ricevute-allegati": {
+    "seoTitle": "PEC nell’appalto edile: ricevute e allegati",
+    "metaDescription": "Come ordinare una PEC di appalto: messaggio, allegati, accettazione e consegna per indirizzo. Con un esempio di revisione della planimetria."
+  },
+  "verifica-lavori-in-corso-appalto-1662": {
+    "seoTitle": "Verifica lavori in corso: sopralluogo e art. 1662",
+    "metaDescription": "Come verificare i lavori prima che finiscano: contratto, sopralluogo, misure e verbale. Che cosa distingue il rilievo dal termine dell’articolo 1662."
   }
 };
 

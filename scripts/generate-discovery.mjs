@@ -105,6 +105,23 @@ righe.push(`- [Conflitti di interesse](${BASE}/studio/conflitti-di-interesse)`);
 righe.push(`- [Contatti](${BASE}/contatti)`);
 righe.push("");
 
+const regions = JSON.parse(readFileSync(join(root, "src/data/territori.json"), "utf8"));
+// Keep the full municipal data and photo credits out of the article bundle.
+const casesByGuide = {};
+for (const region of regions) {
+  for (const { guide, name, path, title } of region.cities) {
+    (casesByGuide[guide] ??= []).push({ name, path, title });
+  }
+}
+writeFileSync(join(root, "src/data/casesByGuide.json"), JSON.stringify(casesByGuide, null, 2) + "\n", "utf-8");
+
+const areas = ["", "## Assistenza sul territorio", "", `[Cerca per Comune](${BASE}/territori)`];
+for (const region of regions) {
+  areas.push("", `### [${region.name}](${BASE}${region.path})`, "");
+  for (const city of region.cities) areas.push(`- [${city.name}](${BASE}${city.path}) — ${city.title}. ${city.scenario}`);
+}
+areas.push("");
+righe.push(...areas);
 writeFileSync(join(root, "public/llms.txt"), righe.join("\n"), "utf-8");
 
 // --- feed.xml ---------------------------------------------------------------

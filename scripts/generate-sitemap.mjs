@@ -24,7 +24,18 @@ const esc = (s) =>
   String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 // path, changefreq, priority
+const regions = JSON.parse(readFileSync(join(root, "src/data/territori.json"), "utf8"));
+const cityImages = new Map();
+for (const region of regions) {
+  for (const city of region.cities) {
+    cityImages.set(city.path, { loc: BASE + "/citta/" + city.photo.slug + ".webp", title: city.name });
+  }
+  cityImages.set(region.path, cityImages.get(region.cities[0].path));
+}
+const territories = ["/territori", ...regions.flatMap(r => [r.path, ...r.cities.map(c => c.path)])]
+  .filter(path => path.startsWith("/territori"));
 const staticPages = [
+  ...territories.map(path => [path, "monthly", "0.7"]),
   ["/", "weekly", "1.0"],
   ["/imprese", "weekly", "0.9"],
   ["/privati", "weekly", "0.9"],
@@ -158,9 +169,11 @@ const piuRecente = (...d) => d.filter(Boolean).sort().at(-1) ?? today;
 const urlPagine = staticPages.map(([path, changefreq, priority]) => {
   const loc = `${BASE}${path}`;
   // gli hub elencano contenuti: cambiano quando cambia il contenuto piu' recente O la pagina stessa
-  const propria = lastmodDi(loc, sorgentePagina[path], null);
+  const propria = territories.includes(path)
+    ? piuRecente(dataGit("src/data/territori.json"), dataGit("src/pages/Territori.tsx"), lastmodPrecedente.get(loc))
+    : lastmodDi(loc, sorgentePagina[path], null);
   const lastmod = lastmodHub[path] ? piuRecente(lastmodHub[path], propria) : (propria ?? lastmodPrecedente.get(loc) ?? today);
-  return { loc, lastmod, changefreq, priority };
+  return { loc, lastmod, changefreq, priority, images: cityImages.has(path) ? [cityImages.get(path)] : [] };
 });
 
 const lastmodFaq = lastmodDi(`${BASE}/domande-frequenti`, "src/data/faq.ts", lastmodContenuti);
