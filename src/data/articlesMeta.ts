@@ -101,6 +101,28 @@ export const articlesMeta: ArticleMeta[] = [
     "updatedAt": "2026-08-18"
   },
   {
+    "slug": "impossibilita-appalto-opera-utile-articolo-1672",
+    "title": "Appalto divenuto impossibile: come documentare la parte di opera ancora utile",
+    "excerpt": "Nell’appalto privato l’articolo 1672 distingue ciò che è stato eseguito da ciò che resta utile al committente. Come preparare prove, rilievi e confronto sul prezzo.",
+    "category": "Privati",
+    "date": "17 Dicembre 2026",
+    "readTime": "11 min",
+    "author": "Studio Legale",
+    "authorKind": "Organization",
+    "cover": "from-navy to-navy-light",
+    "coverImage": "/images/guide/impossibilita-appalto-opera-utile-articolo-1672-cover.webp",
+    "coverAlt": "Fascicolo e chiavi su un banco davanti a un vano di cantiere non terminato",
+    "coverCaption": "Immagine originale generata con IA a scopo illustrativo; non raffigura un cantiere reale.",
+    "intro": "Nell’appalto privato che si scioglie perché completare l’opera è diventato impossibile per una causa non imputabile alle parti, la percentuale di avanzamento non basta. Occorre distinguere ciò che è stato eseguito, che cosa rimane utile e come quella quota corrisponde al prezzo pattuito.",
+    "keywords": [
+      "impossibilità sopravvenuta appalto privato",
+      "articolo 1672 codice civile",
+      "pagamento parte utile dell’opera",
+      "prezzo proporzionale opera compiuta"
+    ],
+    "updatedAt": null
+  },
+  {
     "slug": "impresa-sparita-cantiere-abbandonato",
     "title": "L'impresa ha abbandonato il cantiere: i cinque passi nell'ordine giusto",
     "excerpt": "Cantiere fermo e impresa irraggiungibile? Prima documenta lo stato dei lavori, poi diffida ad adempiere: i cinque passi nell'ordine giusto per far completare l'opera e recuperare acconti e danni.",

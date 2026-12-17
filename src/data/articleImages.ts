@@ -424,6 +424,10 @@ export const articleImages: Record<string, string | null> = {
   // Copertina di «Foto dei difetti dopo la ristrutturazione: costruisci un fascicolo leggibile»
   "foto-difetti-ristrutturazione-fascicolo-cover": "/images/guide/foto-difetti-ristrutturazione-fascicolo-cover.webp",
 
+  // impossibilita-appalto-opera-utile-articolo-1672
+  // Copertina di «Appalto divenuto impossibile: come documentare la parte di opera ancora utile»
+  "impossibilita-appalto-opera-utile-articolo-1672-cover": "/images/guide/impossibilita-appalto-opera-utile-articolo-1672-cover.webp",
+
   // pec-appalto-edile-ricevute-allegati
   // Copertina di «PEC nell’appalto edile: come collegare ricevute e allegati»
   "pec-appalto-edile-ricevute-allegati-cover": null,
@@ -595,6 +599,7 @@ export const articleImageAlt: Record<string, string> = {
   "condono-edilizio-silenzio-assenso-proposte-2027-cover": "Copertina di «Condono edilizio e silenzio-assenso: regole vigenti e proposte per il 2027»",
   "consegna-chiavi-verifica-accettazione-appalto-cover": "Copertina di «Consegna delle chiavi dopo i lavori: quando l’opera si considera accettata?»",
   "foto-difetti-ristrutturazione-fascicolo-cover": "Copertina di «Foto dei difetti dopo la ristrutturazione: costruisci un fascicolo leggibile»",
+  "impossibilita-appalto-opera-utile-articolo-1672-cover": "Fascicolo e chiavi su un banco davanti a un vano di cantiere non terminato",
   "pec-appalto-edile-ricevute-allegati-cover": "Copertina di «PEC nell’appalto edile: come collegare ricevute e allegati»",
   "verifica-lavori-in-corso-appalto-1662-cover": "Copertina di «Verifica dei lavori in corso: quando controllare e cosa mettere a verbale»",
 };
