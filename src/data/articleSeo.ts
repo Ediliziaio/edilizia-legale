@@ -218,6 +218,10 @@ export const ARTICLE_SEO: Record<string, ArticleSeo> = {
     "seoTitle": "Foto dei difetti dopo la ristrutturazione: fascicolo",
     "metaDescription": "Come organizzare le foto dei difetti dopo una ristrutturazione: tre inquadrature, date distinte, originali e copie, con un fascicolo di esempio."
   },
+  "impossibilita-appalto-opera-utile-articolo-1672": {
+    "seoTitle": "Appalto impossibile: parte utile e prezzo (articolo 1672)",
+    "metaDescription": "Nell’appalto privato l’articolo 1672 distingue l’opera eseguita da quella ancora utile. Come documentare i lavori e rapportare la quota al prezzo pattuito."
+  },
   "pec-appalto-edile-ricevute-allegati": {
     "seoTitle": "PEC nell’appalto edile: ricevute e allegati",
     "metaDescription": "Come ordinare una PEC di appalto: messaggio, allegati, accettazione e consegna per indirizzo. Con un esempio di revisione della planimetria."
