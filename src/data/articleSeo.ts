@@ -222,6 +222,10 @@ export const ARTICLE_SEO: Record<string, ArticleSeo> = {
     "seoTitle": "Appalto impossibile: parte utile e prezzo (articolo 1672)",
     "metaDescription": "Nell’appalto privato l’articolo 1672 distingue l’opera eseguita da quella ancora utile. Come documentare i lavori e rapportare la quota al prezzo pattuito."
   },
+  "materiali-committente-difettosi-avviso-articolo-1663": {
+    "seoTitle": "Materiali del committente difettosi: avviso ex art. 1663",
+    "metaDescription": "Quando l’appaltatore deve avvertire il committente dei difetti del materiale fornito: articolo 1663, contenuto dell’avviso, prove e caso pratico."
+  },
   "pec-appalto-edile-ricevute-allegati": {
     "seoTitle": "PEC nell’appalto edile: ricevute e allegati",
     "metaDescription": "Come ordinare una PEC di appalto: messaggio, allegati, accettazione e consegna per indirizzo. Con un esempio di revisione della planimetria."

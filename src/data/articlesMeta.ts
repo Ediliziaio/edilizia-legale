@@ -1065,6 +1065,28 @@ export const articlesMeta: ArticleMeta[] = [
     "updatedAt": "2026-12-13"
   },
   {
+    "slug": "materiali-committente-difettosi-avviso-articolo-1663",
+    "title": "Materiali difettosi forniti dal committente: come documentare l’avviso",
+    "excerpt": "L’articolo 1663 impone il pronto avviso quando un difetto del materiale fornito dal committente può compromettere i lavori. Cosa indicare e quali prove conservare.",
+    "category": "Privati",
+    "date": "18 Dicembre 2026",
+    "readTime": "11 min",
+    "author": "Studio Legale",
+    "authorKind": "Organization",
+    "cover": "from-navy to-navy-light",
+    "coverImage": "/images/guide/materiali-committente-difettosi-avviso-articolo-1663-cover.webp",
+    "coverAlt": "Piastrelle ceramiche e confezioni su un banco di cantiere, con un angolo scheggiato in primo piano",
+    "coverCaption": "Immagine originale generata con IA a scopo illustrativo; non raffigura un cantiere reale.",
+    "intro": "Se l’impresa scopre durante i lavori un difetto del materiale fornito dal committente che può compromettere l’opera, deve avvertirlo prontamente. La guida spiega come rendere verificabile la segnalazione e distinguerla dalle decisioni sulla posa e sui costi.",
+    "keywords": [
+      "materiali difettosi forniti dal committente",
+      "avviso difetti materiale appaltatore",
+      "articolo 1663 codice civile",
+      "documentare difetti materiali appalto privato"
+    ],
+    "updatedAt": null
+  },
+  {
     "slug": "pec-appalto-edile-ricevute-allegati",
     "title": "PEC nell’appalto edile: come collegare ricevute e allegati",
     "excerpt": "Come ordinare una PEC di appalto: messaggio, allegati, accettazione e consegna per indirizzo. Con un esempio di revisione della planimetria.",
