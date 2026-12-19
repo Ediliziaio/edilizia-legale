@@ -74,6 +74,12 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.edilizialegale.it/guide/appalto-per-partite-pagamento-acconto-articolo-1666</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.edilizialegale.it/guide/cappotto-termico-difettoso</loc>
     <lastmod>2026-08-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -414,6 +420,10 @@
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.edilizialegale.it/images/guide/impossibilita-appalto-opera-utile-articolo-1672-cover.webp</image:loc>
+      <image:title>Copertina di «Appalto divenuto impossibile: come documentare la parte di opera ancora utile»</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.edilizialegale.it/guide/impresa-sparita-cantiere-abbandonato</loc>
@@ -512,7 +522,7 @@
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://www.edilizialegale.it/images/guide/materiali-committente-difettosi-avviso-articolo-1663-cover.webp</image:loc>
-      <image:title>Piastrelle ceramiche e confezioni su un banco di cantiere, con un angolo scheggiato in primo piano</image:title>
+      <image:title>Copertina di «Materiali difettosi forniti dal committente: come documentare l’avviso»</image:title>
     </image:image>
   </url>
   <url>
