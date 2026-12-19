@@ -412,6 +412,10 @@ export const articleImages: Record<string, string | null> = {
   // Ufficio di un'impresa edile con un tablet aperto sulla scheda di una commessa: elenco di SAL firmati, varianti, foto del cantiere e documenti
   "come-dimostrare-lavori-eseguiti-3": "/images/guide/come-dimostrare-lavori-eseguiti-3.webp",
 
+  // appalto-per-partite-pagamento-acconto-articolo-1666
+  // Copertina di «Appalto per partite: quando il pagamento è diverso da un acconto»
+  "appalto-per-partite-pagamento-acconto-articolo-1666-cover": null,
+
   // condono-edilizio-silenzio-assenso-proposte-2027
   // Copertina di «Condono edilizio e silenzio-assenso: regole vigenti e proposte per il 2027»
   "condono-edilizio-silenzio-assenso-proposte-2027-cover": "/images/guide/condono-edilizio-silenzio-assenso-proposte-2027-cover.webp",
@@ -429,6 +433,7 @@ export const articleImages: Record<string, string | null> = {
   "impossibilita-appalto-opera-utile-articolo-1672-cover": "/images/guide/impossibilita-appalto-opera-utile-articolo-1672-cover.webp",
 
   // materiali-committente-difettosi-avviso-articolo-1663
+  // Copertina di «Materiali difettosi forniti dal committente: come documentare l’avviso»
   "materiali-committente-difettosi-avviso-articolo-1663-cover": "/images/guide/materiali-committente-difettosi-avviso-articolo-1663-cover.webp",
 
   // pec-appalto-edile-ricevute-allegati
@@ -599,11 +604,12 @@ export const articleImageAlt: Record<string, string> = {
   "come-dimostrare-lavori-eseguiti-1": "Capocantiere in un appartamento in ristrutturazione che fotografa con lo smartphone le tracce degli impianti prima della chiusura con l'intonaco",
   "come-dimostrare-lavori-eseguiti-2": "Committente che firma sullo smartphone un documento di variante mentre il capocantiere indica una parete in costruzione",
   "come-dimostrare-lavori-eseguiti-3": "Ufficio di un'impresa edile con un tablet aperto sulla scheda di una commessa: elenco di SAL firmati, varianti, foto del cantiere e documenti",
+  "appalto-per-partite-pagamento-acconto-articolo-1666-cover": "Copertina di «Appalto per partite: quando il pagamento è diverso da un acconto»",
   "condono-edilizio-silenzio-assenso-proposte-2027-cover": "Copertina di «Condono edilizio e silenzio-assenso: regole vigenti e proposte per il 2027»",
   "consegna-chiavi-verifica-accettazione-appalto-cover": "Copertina di «Consegna delle chiavi dopo i lavori: quando l’opera si considera accettata?»",
   "foto-difetti-ristrutturazione-fascicolo-cover": "Copertina di «Foto dei difetti dopo la ristrutturazione: costruisci un fascicolo leggibile»",
-  "impossibilita-appalto-opera-utile-articolo-1672-cover": "Fascicolo e chiavi su un banco davanti a un vano di cantiere non terminato",
-  "materiali-committente-difettosi-avviso-articolo-1663-cover": "Piastrelle ceramiche e confezioni su un banco di cantiere, con un angolo scheggiato in primo piano",
+  "impossibilita-appalto-opera-utile-articolo-1672-cover": "Copertina di «Appalto divenuto impossibile: come documentare la parte di opera ancora utile»",
+  "materiali-committente-difettosi-avviso-articolo-1663-cover": "Copertina di «Materiali difettosi forniti dal committente: come documentare l’avviso»",
   "pec-appalto-edile-ricevute-allegati-cover": "Copertina di «PEC nell’appalto edile: come collegare ricevute e allegati»",
   "verifica-lavori-in-corso-appalto-1662-cover": "Copertina di «Verifica dei lavori in corso: quando controllare e cosa mettere a verbale»",
 };

@@ -101,28 +101,6 @@ export const articlesMeta: ArticleMeta[] = [
     "updatedAt": "2026-08-18"
   },
   {
-    "slug": "impossibilita-appalto-opera-utile-articolo-1672",
-    "title": "Appalto divenuto impossibile: come documentare la parte di opera ancora utile",
-    "excerpt": "Nell’appalto privato l’articolo 1672 distingue ciò che è stato eseguito da ciò che resta utile al committente. Come preparare prove, rilievi e confronto sul prezzo.",
-    "category": "Privati",
-    "date": "17 Dicembre 2026",
-    "readTime": "11 min",
-    "author": "Studio Legale",
-    "authorKind": "Organization",
-    "cover": "from-navy to-navy-light",
-    "coverImage": "/images/guide/impossibilita-appalto-opera-utile-articolo-1672-cover.webp",
-    "coverAlt": "Fascicolo e chiavi su un banco davanti a un vano di cantiere non terminato",
-    "coverCaption": "Immagine originale generata con IA a scopo illustrativo; non raffigura un cantiere reale.",
-    "intro": "Nell’appalto privato che si scioglie perché completare l’opera è diventato impossibile per una causa non imputabile alle parti, la percentuale di avanzamento non basta. Occorre distinguere ciò che è stato eseguito, che cosa rimane utile e come quella quota corrisponde al prezzo pattuito.",
-    "keywords": [
-      "impossibilità sopravvenuta appalto privato",
-      "articolo 1672 codice civile",
-      "pagamento parte utile dell’opera",
-      "prezzo proporzionale opera compiuta"
-    ],
-    "updatedAt": null
-  },
-  {
     "slug": "impresa-sparita-cantiere-abbandonato",
     "title": "L'impresa ha abbandonato il cantiere: i cinque passi nell'ordine giusto",
     "excerpt": "Cantiere fermo e impresa irraggiungibile? Prima documenta lo stato dei lavori, poi diffida ad adempiere: i cinque passi nell'ordine giusto per far completare l'opera e recuperare acconti e danni.",
@@ -1002,6 +980,28 @@ export const articlesMeta: ArticleMeta[] = [
     "updatedAt": "2026-09-15"
   },
   {
+    "slug": "appalto-per-partite-pagamento-acconto-articolo-1666",
+    "title": "Appalto per partite: quando il pagamento è diverso da un acconto",
+    "excerpt": "Testo elaborato con l’ausilio dell’intelligenza artificiale. Come distinguere l’acconto dal pagamento di una partita verificata nell’appalto privato, con un esempio e l’articolo 1666.",
+    "category": "Privati",
+    "date": "19 Dicembre 2026",
+    "readTime": "11 min",
+    "author": "Studio Legale",
+    "authorKind": "Organization",
+    "cover": "from-navy to-navy-light",
+    "coverImage": "/images/guide/appalto-per-partite-pagamento-acconto-articolo-1666-cover.webp",
+    "coverAlt": "Due soglie affiancate, una finita in parquet e una ancora protetta, viste da un vestibolo con due cartelle di lavoro",
+    "coverCaption": "Immagine originale generata con IA a scopo illustrativo; non raffigura un cantiere reale.",
+    "intro": "Testo elaborato con l’ausilio dell’intelligenza artificiale. Nell’appalto per partite, il pagamento fa presumere l’accettazione della parte pagata; il semplice acconto non ha lo stesso effetto. L’articolo 1666 spiega perché vale il collegamento tra verifica, prestazione e pagamento.",
+    "keywords": [
+      "appalto per partite",
+      "pagamento singole partite articolo 1666",
+      "differenza acconto pagamento partita",
+      "stato avanzamento accettazione appalto privato"
+    ],
+    "updatedAt": null
+  },
+  {
     "slug": "condono-edilizio-silenzio-assenso-proposte-2027",
     "title": "Condono edilizio e silenzio-assenso: regole vigenti e proposte per il 2027",
     "excerpt": "Condono edilizio e silenzio-assenso: come distinguere le proposte per il 2027 dalle regole vigenti e quali documenti esaminare nella pratica.",
@@ -1065,6 +1065,28 @@ export const articlesMeta: ArticleMeta[] = [
     "updatedAt": "2026-12-13"
   },
   {
+    "slug": "impossibilita-appalto-opera-utile-articolo-1672",
+    "title": "Appalto divenuto impossibile: come documentare la parte di opera ancora utile",
+    "excerpt": "Nell’appalto privato l’articolo 1672 distingue ciò che è stato eseguito da ciò che resta utile al committente. Come preparare prove, rilievi e confronto sul prezzo.",
+    "category": "Privati",
+    "date": "17 Dicembre 2026",
+    "readTime": "11 min",
+    "author": "Studio Legale",
+    "authorKind": "Organization",
+    "cover": "from-navy to-navy-light",
+    "coverImage": "/images/guide/impossibilita-appalto-opera-utile-articolo-1672-cover.webp",
+    "coverAlt": "Fascicolo e chiavi su un banco davanti a un vano di cantiere non terminato",
+    "coverCaption": "Immagine originale generata con IA a scopo illustrativo; non raffigura un cantiere reale.",
+    "intro": "Nell’appalto privato che si scioglie perché completare l’opera è diventato impossibile per una causa non imputabile alle parti, la percentuale di avanzamento non basta. Occorre distinguere ciò che è stato eseguito, che cosa rimane utile e come quella quota corrisponde al prezzo pattuito.",
+    "keywords": [
+      "impossibilità sopravvenuta appalto privato",
+      "articolo 1672 codice civile",
+      "pagamento parte utile dell’opera",
+      "prezzo proporzionale opera compiuta"
+    ],
+    "updatedAt": "2026-12-17"
+  },
+  {
     "slug": "materiali-committente-difettosi-avviso-articolo-1663",
     "title": "Materiali difettosi forniti dal committente: come documentare l’avviso",
     "excerpt": "L’articolo 1663 impone il pronto avviso quando un difetto del materiale fornito dal committente può compromettere i lavori. Cosa indicare e quali prove conservare.",
@@ -1084,7 +1106,7 @@ export const articlesMeta: ArticleMeta[] = [
       "articolo 1663 codice civile",
       "documentare difetti materiali appalto privato"
     ],
-    "updatedAt": null
+    "updatedAt": "2026-12-18"
   },
   {
     "slug": "pec-appalto-edile-ricevute-allegati",
