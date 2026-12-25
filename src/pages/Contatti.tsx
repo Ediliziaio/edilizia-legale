@@ -34,7 +34,7 @@ const Contatti = () => {
   return (
     <>
       <SEO
-        title="Contatti | Edilizia Legale — Analisi del Caso in 48 Ore"
+        title="Contatti Edilizia Legale | Controversie tra impresa e cliente"
         description="Raccontaci il tuo caso: entro 48 ore lavorative ricevi una prima valutazione riservata. Telefono, email e PEC dello studio. Operiamo in tutta Italia."
         canonical="https://www.edilizialegale.it/contatti"
         jsonLd={[breadcrumbSchema]}
@@ -66,8 +66,10 @@ const Contatti = () => {
                   <div className="bg-white rounded-2xl border border-border p-7 lg:p-9">
                     <h2 className="text-2xl font-bold text-navy mb-3">Scrivici</h2>
                     <p className="text-foreground/70 leading-relaxed mb-6">
-                      Il modo più rapido è il modulo: ci arriva già organizzato per silo (impresa o privato) e tipo di
-                      problema, e ci permette di risponderti con una valutazione utile, non con un "ci sentiamo".
+                      Indica se hai affidato i lavori o se li hai eseguiti. Specifica se il committente è un privato, un condominio o un ente pubblico. Poi descrivi il punto su cui manca un accordo.
+                    </p>
+                    <p className="text-foreground/80 mb-5">
+                      Se contesti un lavoro, spiega che cosa prevedeva il preventivo e cosa hai trovato alla consegna. Se aspetti un pagamento, indica la fase completata e la risposta ricevuta. Annota le date delle comunicazioni e tieni i documenti a portata di mano per il colloquio.
                     </p>
                     <Button
                       onClick={() => setIsContactOpen(true)}
